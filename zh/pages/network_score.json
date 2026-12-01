@@ -44,5 +44,12 @@
   "ns_mon_ok_named": "✓ 网络正由监视器监控：{0}",
   "ns_mon_ok": "✓ 网络已纳入监控",
   "ns_mon_fail": "✗ 网络未监控",
-  "ns_mon_adv": "通过配置监视器（watcher）启用网络监控，以便实时发现拓扑变化、链路故障与度量变更。"
+  "ns_mon_adv": "通过配置监视器（watcher）启用网络监控，以便实时发现拓扑变化、链路故障与度量变更。",
+  "ns_srv6c_ok": "✓ 所有 SRv6 路由器均以同一格式通告压缩 End SID",
+  "ns_srv6c_nocsid": "✗ 有 {0} 台路由器未通告压缩 End SID",
+  "ns_srv6c_nocsid_adv": "在以下路由器上启用 NEXT-CSID 或 REPLACE-CSID：{0}。否则其 SID 在 SID 列表中占用完整的 128 位。",
+  "ns_srv6c_structure": "✗ 有 {0} 台路由器在同一块内通告了不同的 SID 结构",
+  "ns_srv6c_structure_adv": "为以下路由器的每个块使用相同的 Locator Block、Locator Node 和 Function 长度：{0}。",
+  "ns_srv6c_mixed": "✗ NEXT-CSID 路由器（{0}）与 REPLACE-CSID 路由器（{1}）混用",
+  "ns_srv6c_mixed_adv": "在域内使用同一种压缩方式：一个 SID 列表无法同时打包两者。"
 }
