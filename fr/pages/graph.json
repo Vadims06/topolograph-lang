@@ -130,6 +130,7 @@
   "score_check.area_design": "Conception des zones",
   "score_check.critical_redundancy": "Redondance des nœuds critiques",
   "score_check.network_monitored": "Supervisé par un watcher",
+  "score_check.srv6_compression": "Compression SRv6",
   "coloring_label": "Coloration",
   "coloring_single": "Une seule couleur",
   "coloring_area": "Par area",

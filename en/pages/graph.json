@@ -129,6 +129,7 @@
   "score_check.area_design": "Area design",
   "score_check.critical_redundancy": "Critical node redundancy",
   "score_check.network_monitored": "Monitored by a watcher",
+  "score_check.srv6_compression": "SRv6 compression",
   "coloring_label": "Colouring",
   "coloring_single": "Single colour",
   "coloring_area": "By area",

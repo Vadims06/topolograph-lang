@@ -130,6 +130,7 @@
   "score_check.area_design": "Projeto de áreas",
   "score_check.critical_redundancy": "Redundância de nós críticos",
   "score_check.network_monitored": "Monitorado por um watcher",
+  "score_check.srv6_compression": "Compressão SRv6",
   "coloring_label": "Coloração",
   "coloring_single": "Uma só cor",
   "coloring_area": "Por área",

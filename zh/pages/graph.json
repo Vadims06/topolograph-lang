@@ -130,6 +130,7 @@
   "score_check.area_design": "区域设计",
   "score_check.critical_redundancy": "关键节点冗余",
   "score_check.network_monitored": "由 watcher 监控",
+  "score_check.srv6_compression": "SRv6 压缩",
   "coloring_label": "着色",
   "coloring_single": "单一颜色",
   "coloring_area": "按区域",

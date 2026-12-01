@@ -251,6 +251,7 @@
   "score_check.area_design": "Дизайн областей",
   "score_check.critical_redundancy": "Резервирование критичных узлов",
   "score_check.network_monitored": "Мониторинг watcher",
+  "score_check.srv6_compression": "Сжатие SRv6",
   "legend_central_nodes": "центральные узлы",
   "legend_single_point_of_failure": "единая точка отказа: отрезает часть сети",
   "legend_fault_tolerant": "отказоустойчивые узлы",
