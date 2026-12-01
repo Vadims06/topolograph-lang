@@ -44,5 +44,12 @@
   "ns_mon_ok_named": "✓ Red monitorizada por el watcher: {0}",
   "ns_mon_ok": "✓ Red monitorizada",
   "ns_mon_fail": "✗ Red no monitorizada",
-  "ns_mon_adv": "Habilite el monitoreo configurando un watcher para detectar cambios de topología, fallos de enlace y métricas en tiempo real."
+  "ns_mon_adv": "Habilite el monitoreo configurando un watcher para detectar cambios de topología, fallos de enlace y métricas en tiempo real.",
+  "ns_srv6c_ok": "✓ Todos los routers SRv6 anuncian un End SID comprimido en un mismo formato",
+  "ns_srv6c_nocsid": "✗ {0} router(s) no anuncian un End SID comprimido",
+  "ns_srv6c_nocsid_adv": "Habilite NEXT-CSID o REPLACE-CSID en: {0}. Sin ello sus SID ocupan 128 bits completos en la lista de SID.",
+  "ns_srv6c_structure": "✗ {0} router(s) anuncian otra estructura de SID dentro de un mismo bloque",
+  "ns_srv6c_structure_adv": "Use una sola longitud de Locator Block, Locator Node y Function por bloque en: {0}.",
+  "ns_srv6c_mixed": "✗ Routers NEXT-CSID ({0}) mezclados con routers REPLACE-CSID ({1})",
+  "ns_srv6c_mixed_adv": "Use un solo tipo de compresión en el dominio: una lista de SID no puede empaquetar ambos."
 }
