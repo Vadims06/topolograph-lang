@@ -433,6 +433,8 @@
   "paths_sid_title": "Список SID SRv6",
   "paths_sid_minimal": "Минимальный",
   "paths_sid_strict": "Строгий",
+  "paths_sid_compressed": "Сжатый",
+  "paths_sid_header": "SRH {plain} Б -> {compressed} Б",
   "paths_link": "связь ›",
   "paths_link_label": "Открыть карточку связи {from} → {to}",
   "paths_not_built": "Путь не построен",

@@ -429,6 +429,8 @@
   "paths_sid_title": "SRv6 SID list",
   "paths_sid_minimal": "Minimal",
   "paths_sid_strict": "Strict",
+  "paths_sid_compressed": "Compressed",
+  "paths_sid_header": "SRH {plain} B -> {compressed} B",
   "paths_link": "link ›",
   "paths_link_label": "Open the card of the link {from} → {to}",
   "paths_not_built": "Path not built",

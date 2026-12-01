@@ -429,6 +429,8 @@
   "paths_sid_title": "Lista de SID SRv6",
   "paths_sid_minimal": "Mínima",
   "paths_sid_strict": "Estricta",
+  "paths_sid_compressed": "Comprimida",
+  "paths_sid_header": "SRH {plain} B -> {compressed} B",
   "paths_link": "enlace ›",
   "paths_link_label": "Abrir la ficha del enlace {from} → {to}",
   "paths_not_built": "Ruta no calculada",

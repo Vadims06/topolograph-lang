@@ -429,6 +429,8 @@
   "paths_sid_title": "SRv6 SID 列表",
   "paths_sid_minimal": "最小",
   "paths_sid_strict": "严格",
+  "paths_sid_compressed": "压缩",
+  "paths_sid_header": "SRH {plain} 字节 -> {compressed} 字节",
   "paths_link": "链路 ›",
   "paths_link_label": "打开链路 {from} → {to} 的卡片",
   "paths_not_built": "未能构建路径",
