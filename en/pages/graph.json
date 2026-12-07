@@ -535,6 +535,7 @@
   "watcher_connected": "connected",
   "watcher_offline": "not connected",
   "demo_title": "Demo graph",
+  "demo_title_isis_srv6": "IS-IS SRv6 demo",
   "graph_actions": "Graph actions",
   "tab_failure": "Failure impact",
   "column.link": "Link",

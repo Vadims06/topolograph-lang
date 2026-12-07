@@ -47,6 +47,7 @@
   "open_demo": "打开演示图",
   "demo_failed": "无法打开演示图",
   "demo_title": "演示图",
+  "demo_title_isis_srv6": "IS-IS SRv6 演示图",
   "demo_badge": "演示",
   "wizard_title": "添加拓扑图",
   "wizard_title_watcher": "添加 watcher",

@@ -47,6 +47,7 @@
   "open_demo": "Abrir grafo de demonstração",
   "demo_failed": "Não foi possível abrir o grafo de demonstração",
   "demo_title": "Grafo de demonstração",
+  "demo_title_isis_srv6": "Grafo de demonstração IS-IS SRv6",
   "demo_badge": "demo",
   "wizard_title": "Adicionar grafo",
   "wizard_title_watcher": "Adicionar watcher",

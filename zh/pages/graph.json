@@ -535,6 +535,7 @@
   "watcher_connected": "已连接",
   "watcher_offline": "未连接",
   "demo_title": "演示图",
+  "demo_title_isis_srv6": "IS-IS SRv6 演示图",
   "graph_actions": "图操作",
   "tab_failure": "故障影响",
   "column.link": "链路",

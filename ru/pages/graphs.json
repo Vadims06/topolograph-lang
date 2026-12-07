@@ -46,6 +46,7 @@
   "compare_cancel": "Отмена",
   "open_demo": "Открыть демо-граф",
   "demo_title": "Демо-граф",
+  "demo_title_isis_srv6": "Демо IS-IS SRv6",
   "demo_badge": "демо",
   "wizard_title": "Добавить граф",
   "wizard_close": "Закрыть",
