@@ -41,6 +41,8 @@
   "last_event_network": "Red",
   "last_event_temetric": "Enlace TE",
   "last_event_node": "Flag del router",
+  "last_event_srv6_locator": "Locator SRv6",
+  "last_event_srv6_end_x": "SRv6 End.X",
   "col_actions": "Acciones",
   "delete_watcher": "Eliminar",
   "new_install_command": "Nuevo comando de instalación",

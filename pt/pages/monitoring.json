@@ -41,6 +41,8 @@
   "last_event_network": "Rede",
   "last_event_temetric": "Link TE",
   "last_event_node": "Flag do roteador",
+  "last_event_srv6_locator": "Locator SRv6",
+  "last_event_srv6_end_x": "SRv6 End.X",
   "col_actions": "Ações",
   "delete_watcher": "Excluir",
   "new_install_command": "Novo comando de instalação",
