@@ -1,5 +1,7 @@
 {
   "heading": "Entrar",
+  "via_oidc": "Entrar com o provedor da organização",
+  "oidc_provider": "Provedor: {name}",
   "via_google": "Entrar com o Google",
   "via_github": "Entrar com o GitHub",
   "via_yandex": "Entrar com o Yandex",
