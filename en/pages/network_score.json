@@ -24,7 +24,7 @@
   "ns_dup_ok": "✓ No duplicate terminated networks",
   "ns_dup_fail": "✗ {0} duplicate terminated network(s) found",
   "ns_dup_adv": "Review network termination: {0}. Ensure each subnet is advertised by only the appropriate router(s). Check for duplicate LSA advertisements or misconfigured network statements.",
-  "ns_sid_ok": "✓ Every node SID belongs to one router",
+  "ns_sid_ok": "✓ Every node SID belongs to one router, and every SR router has one",
   "ns_sid_fail": "✗ {0} SID problem(s) found",
   "ns_sid_adv": "Open Analysis, Duplicated SIDs: a node SID must belong to one router, and every Segment Routing router needs one.",
   "ns_ecmp_disabled": "⚠ ECMP check disabled",

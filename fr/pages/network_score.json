@@ -24,7 +24,7 @@
   "ns_dup_ok": "✓ Aucun réseau terminé en double",
   "ns_dup_fail": "✗ {0} réseau(x) terminé(s) en double",
   "ns_dup_adv": "Contrôlez l’annonce : {0}. Chaque sous-réseau ne doit être annoncé que par les routeurs appropriés. Cherchez des LSA dupliqués ou des erreurs « network ».",
-  "ns_sid_ok": "✓ Chaque SID de nœud appartient à un seul routeur",
+  "ns_sid_ok": "✓ Chaque SID de nœud appartient à un seul routeur et chaque routeur SR en a un",
   "ns_sid_fail": "✗ {0} problème(s) de SID trouvé(s)",
   "ns_sid_adv": "Ouvrez Analyse, SID dupliqués : un SID de nœud doit appartenir à un seul routeur et chaque routeur Segment Routing en a besoin d'un.",
   "ns_ecmp_disabled": "⚠ Vérification ECMP désactivée",

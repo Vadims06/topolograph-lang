@@ -24,7 +24,7 @@
   "ns_dup_ok": "✓ 无重复终结网络",
   "ns_dup_fail": "✗ 发现 {0} 个重复终结网络",
   "ns_dup_adv": "检查网络终结与通告：{0}。每个子网仅应由合适的路由器通告；排查重复 LSA 或错误的 network 语句。",
-  "ns_sid_ok": "✓ 每个节点 SID 只属于一台路由器",
+  "ns_sid_ok": "✓ 每个节点 SID 只属于一台路由器，且每台 SR 路由器都有节点 SID",
   "ns_sid_fail": "✗ 发现 {0} 个 SID 问题",
   "ns_sid_adv": "请打开“分析”中的“重复的 SID”：节点 SID 必须只属于一台路由器，且每台运行 Segment Routing 的路由器都需要一个。",
   "ns_ecmp_disabled": "⚠ ECMP 检查已禁用",
