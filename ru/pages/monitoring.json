@@ -41,7 +41,7 @@
   "last_event_network": "Сеть",
   "last_event_temetric": "TE-связь",
   "last_event_node": "Флаг роутера",
-  "last_event_srv6_locator": "SRv6-локатор",
+  "last_event_srv6_locator": "SRv6 locator",
   "last_event_srv6_end_x": "SRv6 End.X",
   "col_actions": "Действия",
   "delete_watcher": "Удалить",
