@@ -41,6 +41,8 @@
   "last_event_network": "Network",
   "last_event_temetric": "TE link",
   "last_event_node": "Router flag",
+  "last_event_srv6_locator": "SRv6 locator",
+  "last_event_srv6_end_x": "SRv6 End.X",
   "col_actions": "Actions",
   "delete_watcher": "Delete",
   "new_install_command": "New install command",

@@ -813,7 +813,7 @@
   "srv6_header_size_typed": "SRH {compressed} 字节",
   "srv6_header_copy": "复制 SID 列表",
   "paths_sid_list_sr": "SID 列表（可选）",
-  "paths_srv6_failure_unknown_sid": "在 {router} 处停止：下一个 SID 未被通告",
+  "paths_srv6_failure_unknown_sid": "在 {router} 处停止：下一个 SID {sid} 未被通告",
   "paths_srv6_failure_ends_before_to": "SID 列表在 {end} 结束，而终点是 {to}",
   "paths_srv6_failure_not_an_address": "第 {entry} 项不是 IPv6 地址",
   "paths_srv6_failure_unreachable": "在 {router} 处停止：没有到 {owner}（下一个 SID 的所有者）的路径",

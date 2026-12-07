@@ -41,6 +41,8 @@
   "last_event_network": "网络",
   "last_event_temetric": "TE 链路",
   "last_event_node": "路由器标志",
+  "last_event_srv6_locator": "SRv6 Locator",
+  "last_event_srv6_end_x": "SRv6 End.X",
   "col_actions": "操作",
   "delete_watcher": "删除",
   "new_install_command": "新的安装命令",

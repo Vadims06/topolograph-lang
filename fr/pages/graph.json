@@ -813,7 +813,7 @@
   "srv6_header_size_typed": "SRH {compressed} o",
   "srv6_header_copy": "Copier la liste de SID",
   "paths_sid_list_sr": "Liste de SID (facultatif)",
-  "paths_srv6_failure_unknown_sid": "S'arrête à {router} : le SID suivant n'est pas annoncé",
+  "paths_srv6_failure_unknown_sid": "S'arrête à {router} : le SID suivant {sid} n'est pas annoncé",
   "paths_srv6_failure_ends_before_to": "La liste de SID se termine à {end}, alors que Vers est {to}",
   "paths_srv6_failure_not_an_address": "L'entrée {entry} n'est pas une adresse IPv6",
   "paths_srv6_failure_unreachable": "S'arrête à {router} : aucun chemin vers {owner}, le propriétaire du SID suivant",
