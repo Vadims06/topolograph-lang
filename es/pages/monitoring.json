@@ -43,7 +43,7 @@
   "last_event_node": "Flag del router",
   "last_event_srv6_locator": "Locator SRv6",
   "last_event_srv6_end_x": "SRv6 End.X",
-  "last_event_sr_capability": "Capacidad SR",
+  "last_event_sr_capability": "SR capability",
   "last_event_prefix_sid": "Prefix-SID",
   "last_event_adj_sid": "Adj-SID",
   "col_actions": "Acciones",
