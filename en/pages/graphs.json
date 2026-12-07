@@ -47,6 +47,7 @@
   "open_demo": "Open demo graph",
   "demo_failed": "Unable to open the demo graph",
   "demo_title": "Demo graph",
+  "demo_title_isis_srv6": "IS-IS SRv6 demo",
   "demo_badge": "demo",
   "wizard_title": "Add graph",
   "wizard_title_watcher": "Add watcher",

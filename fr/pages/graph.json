@@ -530,6 +530,7 @@
   "watcher_connected": "connecté",
   "watcher_offline": "non connecté",
   "demo_title": "Graphe de démonstration",
+  "demo_title_isis_srv6": "Graphe de démonstration IS-IS SRv6",
   "graph_actions": "Actions sur le graphe",
   "tab_failure": "Impact de la panne",
   "column.link": "Lien",

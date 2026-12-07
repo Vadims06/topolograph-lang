@@ -534,6 +534,7 @@
   "watcher_connected": "подключён",
   "watcher_offline": "не подключён",
   "demo_title": "Демо-граф",
+  "demo_title_isis_srv6": "Демо IS-IS SRv6",
   "graph_actions": "Действия с графом",
   "tab_failure": "Последствия отказа",
   "column.link": "Связь",

@@ -47,6 +47,7 @@
   "open_demo": "Ouvrir le graphe de démonstration",
   "demo_failed": "Impossible d'ouvrir le graphe de démonstration",
   "demo_title": "Graphe de démonstration",
+  "demo_title_isis_srv6": "Graphe de démonstration IS-IS SRv6",
   "demo_badge": "démo",
   "wizard_title": "Ajouter un graphe",
   "wizard_title_watcher": "Ajouter un watcher",
