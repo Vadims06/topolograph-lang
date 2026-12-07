@@ -855,7 +855,7 @@
   "srv6_header_size_typed": "SRH {compressed} Б",
   "srv6_header_copy": "Скопировать список SID",
   "paths_sid_list_sr": "Список SID (необязательно)",
-  "paths_srv6_failure_unknown_sid": "Останавливается на {router}: следующий SID не объявлен",
+  "paths_srv6_failure_unknown_sid": "Останавливается на {router}: следующий SID {sid} не объявлен",
   "paths_srv6_failure_ends_before_to": "Список SID заканчивается на {end}, а «Куда» — {to}",
   "paths_srv6_failure_not_an_address": "Запись {entry} не является адресом IPv6",
   "paths_srv6_failure_unreachable": "Останавливается на {router}: нет пути до {owner}, владельца следующего SID",
