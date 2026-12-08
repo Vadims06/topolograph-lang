@@ -1,5 +1,7 @@
 {
   "heading": "Iniciar sesión",
+  "via_oidc": "Iniciar sesión con el proveedor de la organización",
+  "oidc_provider": "Proveedor: {name}",
   "via_google": "Iniciar sesión con Google",
   "via_github": "Iniciar sesión con GitHub",
   "via_yandex": "Iniciar sesión con Yandex",

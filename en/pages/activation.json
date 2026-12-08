@@ -1,0 +1,16 @@
+{
+  "_meta": {
+    "title": "Activation - Topolograph"
+  },
+  "heading": "Activation",
+  "state_none": "Not activated",
+  "state_active": "Active until {until}",
+  "state_refused": "Code refused: {reason}",
+  "features": "Features: {features}",
+  "profile": "Profile: {profile}",
+  "installation_id": "Installation ID",
+  "request": "Activation request",
+  "copy": "Copy",
+  "code": "Activation code",
+  "activate": "Activate"
+}

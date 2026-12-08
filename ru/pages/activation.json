@@ -1,0 +1,16 @@
+{
+  "_meta": {
+    "title": "Активация - Topolograph"
+  },
+  "heading": "Активация",
+  "state_none": "Не активирована",
+  "state_active": "Действует до {until}",
+  "state_refused": "Код отклонён: {reason}",
+  "features": "Функции: {features}",
+  "profile": "Профиль: {profile}",
+  "installation_id": "Идентификатор установки",
+  "request": "Запрос активации",
+  "copy": "Копировать",
+  "code": "Код активации",
+  "activate": "Активировать"
+}

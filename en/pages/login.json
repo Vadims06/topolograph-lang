@@ -1,5 +1,7 @@
 {
   "heading": "Login",
+  "via_oidc": "Sign in with your organisation's provider",
+  "oidc_provider": "Provider: {name}",
   "via_google": "Login via Google",
   "via_github": "Login via GitHub",
   "via_yandex": "Login via Yandex",
