@@ -31,6 +31,8 @@
   "page_rb-ospf_text": "containerlab ospf01: uma alteração, um evento",
   "page_rb-isis_title": "IS-IS Watcher",
   "page_rb-isis_text": "o mesmo para IS-IS",
+  "page_rb-srv6_title": "SRv6",
+  "page_rb-srv6_text": "locators, End.X SIDs, SID lists, uSID: isis01 lab",
   "page_rb-bgp_title": "BGP e VPN",
   "page_rb-bgp_text": "caminho em uma VPN, EVPN, BMP",
   "page_rb-path_title": "Cálculo de caminhos",
