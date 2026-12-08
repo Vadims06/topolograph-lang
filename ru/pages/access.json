@@ -226,5 +226,11 @@
   "alr_forecast_week_other": "По событиям за последние {span}: около {count} сообщений в день, {week} в неделю",
   "alr_forecast_none": "За последние {span} таких событий не было",
   "alr_refusal_channel_limit": "Достигнут предел количества каналов",
-  "alr_refusal_rule_limit": "Достигнут предел количества правил"
+  "alr_refusal_rule_limit": "Достигнут предел количества правил",
+  "account_delete": "Удалить учётную запись",
+  "account_delete_warning": "Графы, watcher-ы и все остальные данные учётной записи удаляются без возможности восстановления. Для подтверждения введите свой логин.",
+  "account_delete_login": "Логин",
+  "account_delete_password": "Пароль",
+  "account_delete_wrong_password": "Неверный пароль",
+  "account_delete_sign_in_again": "Удаление доступно только после повторного входа."
 }
