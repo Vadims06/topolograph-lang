@@ -226,5 +226,11 @@
   "alr_forecast_week_other": "Pelos eventos dos últimos {span}: cerca de {count} mensagens por dia, {week} por semana",
   "alr_forecast_none": "Não houve tais eventos nos últimos {span}",
   "alr_refusal_channel_limit": "Limite de canais atingido",
-  "alr_refusal_rule_limit": "Limite de regras atingido"
+  "alr_refusal_rule_limit": "Limite de regras atingido",
+  "account_delete": "Excluir conta",
+  "account_delete_warning": "Os grafos, os watchers e todos os outros dados da conta são excluídos definitivamente. Digite seu login para confirmar.",
+  "account_delete_login": "Login",
+  "account_delete_password": "Senha",
+  "account_delete_wrong_password": "Senha incorreta",
+  "account_delete_sign_in_again": "Para excluir é preciso entrar novamente."
 }

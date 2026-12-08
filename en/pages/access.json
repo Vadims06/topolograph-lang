@@ -226,5 +226,11 @@
   "alr_forecast_week_other": "From events over the last {span}: about {count} messages per day, {week} per week",
   "alr_forecast_none": "No such events in the last {span}",
   "alr_refusal_channel_limit": "Channel limit reached",
-  "alr_refusal_rule_limit": "Rule limit reached"
+  "alr_refusal_rule_limit": "Rule limit reached",
+  "account_delete": "Delete account",
+  "account_delete_warning": "Graphs, watchers and all other data of the account are deleted for good. Type your login to confirm.",
+  "account_delete_login": "Login",
+  "account_delete_password": "Password",
+  "account_delete_wrong_password": "Wrong password",
+  "account_delete_sign_in_again": "Deleting needs a new sign-in."
 }
