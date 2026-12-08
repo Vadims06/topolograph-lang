@@ -123,6 +123,7 @@
   "sid_problem.duplicated_node_sid": "SID de nó duplicado",
   "sid_problem.duplicated_end_sid": "End SID duplicado",
   "sid_problem.no_node_sid": "Sem SID de nó",
+  "sid_problem.shared_locator": "Localizador anunciado por vários roteadores",
   "score_check.unidirectional": "Links unidirecionais",
   "score_check.asymmetric_edges": "Custos de link assimétricos",
   "score_check.asymmetric_paths": "Caminhos assimétricos",

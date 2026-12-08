@@ -122,6 +122,7 @@
   "sid_problem.duplicated_node_sid": "Duplicated node SID",
   "sid_problem.duplicated_end_sid": "Duplicated End SID",
   "sid_problem.no_node_sid": "No node SID",
+  "sid_problem.shared_locator": "Locator advertised by several routers",
   "score_check.unidirectional": "Unidirectional links",
   "score_check.asymmetric_edges": "Asymmetric link costs",
   "score_check.asymmetric_paths": "Asymmetric paths",
