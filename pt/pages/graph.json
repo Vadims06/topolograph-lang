@@ -589,6 +589,7 @@
   "analysis_eyebrow": "Análise",
   "analysis_unidir_edges": "Links unidirecionais",
   "analysis_asymmetric_edges": "Custos de link assimétricos",
+  "analysis_asymmetric_links": "Links assimétricos: {count}",
   "analysis_unsym_paths": "Caminhos assimétricos",
   "analysis_heatmap": "Mapa de calor da rede",
   "analysis_backup_paths_in_ecmp": "Backup em ECMP",

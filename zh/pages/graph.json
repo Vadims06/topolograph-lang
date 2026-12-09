@@ -589,6 +589,7 @@
   "analysis_eyebrow": "分析",
   "analysis_unidir_edges": "单向链路",
   "analysis_asymmetric_edges": "不对称的链路 cost",
+  "analysis_asymmetric_links": "不对称链路：{count}",
   "analysis_unsym_paths": "不对称路径",
   "analysis_heatmap": "网络热力图",
   "analysis_backup_paths_in_ecmp": "ECMP 中的备份",

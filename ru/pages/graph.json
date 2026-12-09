@@ -593,6 +593,7 @@
   "analysis_eyebrow": "Анализ",
   "analysis_unidir_edges": "Односторонние связи",
   "analysis_asymmetric_edges": "Асимметричный cost связей",
+  "analysis_asymmetric_links": "Асимметричных линков: {count}",
   "analysis_unsym_paths": "Асимметричные пути",
   "analysis_heatmap": "Тепловая карта сети",
   "analysis_backup_paths_in_ecmp": "Резерв в ECMP",
