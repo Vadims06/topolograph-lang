@@ -292,5 +292,9 @@
   "alj_col_delivered": "Livré",
   "alj_state_open": "en cours",
   "alj_state_ended": "terminée à {clock}",
-  "alj_empty": "Aucune alerte active"
+  "alj_empty": "Aucune alerte active",
+  "yaml_warning_ignored_name": "Attribut ignoré : les noms contenant « . » ou « $ » ne sont pas enregistrés",
+  "yaml_warning_ignored_reserved": "Attribut ignoré : « {name} » est réservé",
+  "yaml_warning_converted_to_number": "Texte converti en nombre",
+  "yaml_warning_line": "Ligne {line} : {text}"
 }

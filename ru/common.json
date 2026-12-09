@@ -294,5 +294,9 @@
   "alj_col_delivered": "Доставлено",
   "alj_state_open": "продолжается",
   "alj_state_ended": "закончилось {clock}",
-  "alj_empty": "Активных оповещений нет"
+  "alj_empty": "Активных оповещений нет",
+  "yaml_warning_ignored_name": "Атрибут пропущен: имена с «.» или «$» не сохраняются",
+  "yaml_warning_ignored_reserved": "Атрибут пропущен: «{name}» зарезервировано",
+  "yaml_warning_converted_to_number": "Текст преобразован в число",
+  "yaml_warning_line": "Строка {line}: {text}"
 }
