@@ -226,5 +226,11 @@
   "alr_forecast_week_other": "根据最近 {span} 的事件：约每天 {count} 条消息，每周 {week} 条",
   "alr_forecast_none": "最近 {span} 内没有此类事件",
   "alr_refusal_channel_limit": "已达到渠道数量上限",
-  "alr_refusal_rule_limit": "已达到规则数量上限"
+  "alr_refusal_rule_limit": "已达到规则数量上限",
+  "account_delete": "删除账户",
+  "account_delete_warning": "账户的图、watcher 以及所有其他数据将被永久删除。请输入您的登录名以确认。",
+  "account_delete_login": "登录名",
+  "account_delete_password": "密码",
+  "account_delete_wrong_password": "密码错误",
+  "account_delete_sign_in_again": "删除前需要重新登录。"
 }
