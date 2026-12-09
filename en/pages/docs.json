@@ -954,7 +954,7 @@
   "rs5_rollback": "**Rollback:** None; this section only reads.",
   "rs6_nav": "Owner of a SID",
   "rs6_t": "6. Finding the router that owns a SID",
-  "rs6_p0": "A node SID belongs to the router whose locator covers it; an End.X SID belongs to the router that advertises it, on the link named by its neighbor. The router confirms the locator side: its IPv6 route to a locator points toward the owner and shows the cost.",
+  "rs6_p0": "A node SID belongs to the router whose locator covers it; an End.X SID belongs to the link between the router that advertises it and that router's neighbor. The router confirms the locator side: its IPv6 route to a locator points toward the owner and shows the cost.",
   "rs6_cmd": "sudo docker exec clab-isis01-router1 vtysh -c 'show ipv6 route fc00:0:6::'",
   "rs6_out": "Routing entry for fc00:0:6::/48\n  Known via \"isis\", distance 115, metric 20, best\n  Last update 00:02:10 ago\n  Flags: Selected\n  Status: Installed\n  * fe80::a8c1:abff:fe41:7320, via eth1, weight 1",
   "rs6_alt": "Find on graph with the attribute SID and the value fc00:0:3:5::: the link router3 - router6 is highlighted.",
