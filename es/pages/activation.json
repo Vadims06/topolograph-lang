@@ -1,0 +1,28 @@
+{
+  "_meta": {
+    "title": "Activación - Topolograph"
+  },
+  "heading": "Activación",
+  "state_none": "No activado",
+  "state_active": "Activo hasta {until}",
+  "state_refused": "Código de activación rechazado: {reason}",
+  "features": "Funciones: {features}",
+  "profile": "Perfil: {profile}",
+  "installation_id": "ID de la instalación",
+  "request": "Solicitud de activación",
+  "copy": "Copiar",
+  "code": "Código de activación",
+  "activate": "Activar",
+  "refusal_damaged": "El código de activación está dañado o se emitió para otra versión. Cópielo de nuevo completo.",
+  "refusal_not_topolograph": "Este código de activación no lo emitió Topolograph.",
+  "refusal_other_installation": "Este código de activación se emitió para otra instalación.",
+  "refusal_clock_behind": "El reloj del servidor está por detrás del código de activación. Compruebe la hora del servidor.",
+  "refusal_ended": "Este código de activación ha caducado. Obtenga uno nuevo.",
+  "refusal_newer_installed": "Ya hay instalado un código de activación más reciente.",
+  "refusal_request_expired": "La solicitud de activación ha caducado. Copie una nueva.",
+  "feature_watchers": "Watchers",
+  "feature_te_tunnels": "Túneles TE",
+  "feature_sso": "Inicio de sesión mediante el proveedor de la organización",
+  "profile_online": "Servicio en línea",
+  "profile_self_hosted": "Autoalojado"
+}
