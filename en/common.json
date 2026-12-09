@@ -291,5 +291,9 @@
   "alj_col_delivered": "Delivered",
   "alj_state_open": "ongoing",
   "alj_state_ended": "ended {clock}",
-  "alj_empty": "No active alerts"
+  "alj_empty": "No active alerts",
+  "yaml_warning_ignored_name": "Attribute ignored: names with \".\" or \"$\" are not stored",
+  "yaml_warning_ignored_reserved": "Attribute ignored: \"{name}\" is reserved",
+  "yaml_warning_converted_to_number": "Text converted to a number",
+  "yaml_warning_line": "Line {line}: {text}"
 }
