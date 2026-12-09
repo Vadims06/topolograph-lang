@@ -292,5 +292,9 @@
   "alj_col_delivered": "已送达",
   "alj_state_open": "持续中",
   "alj_state_ended": "已于 {clock} 结束",
-  "alj_empty": "没有进行中的告警"
+  "alj_empty": "没有进行中的告警",
+  "yaml_warning_ignored_name": "属性已忽略：包含 \".\" 或 \"$\" 的名称不会被保存",
+  "yaml_warning_ignored_reserved": "属性已忽略：\"{name}\" 为保留名称",
+  "yaml_warning_converted_to_number": "文本已转换为数字",
+  "yaml_warning_line": "第 {line} 行：{text}"
 }
