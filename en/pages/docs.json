@@ -1,7 +1,24 @@
 {
   "_meta": {
     "title": "Documentation",
-    "description": "Guides, references and runbooks for Topolograph."
+    "description": "Guides, references and runbooks for Topolograph.",
+    "description_start": "What Topolograph does with OSPF, IS-IS and BGP data: shortest paths, failure impact, change monitoring, and where to begin.",
+    "description_upload": "Build an OSPF or IS-IS topology from the LSDB of one router per area: supported vendors, show commands and the upload wizard.",
+    "description_watcher": "Stream OSPF, IS-IS and BGP changes into Topolograph in real time through a watcher over a GRE, BGP-LS or BMP session.",
+    "description_docker": "Run Topolograph on your own server with docker compose: environment variables, data storage and upgrades.",
+    "description_rb-ospf": "OSPF Watcher runbook on a containerlab lab: one controlled change at a time, checked in the watcher log, Monitoring, the SDK and the AI agent.",
+    "description_rb-isis": "IS-IS Watcher runbook on a containerlab lab: link, prefix and adjacency changes checked in the watcher log, Monitoring and the SDK, plus per-level CSPF.",
+    "description_rb-srv6": "SRv6 runbook on an IS-IS lab: locators, End.X SIDs, SID lists and uSID compression, checked on the router, in Topolograph, the SDK and the AI agent.",
+    "description_rb-bgp": "BGP runbook: best-path decisions, route changes over time, VPN and EVPN routes, and the BGP next hop resolved through OSPF.",
+    "description_rb-path": "Path calculation step by step: IGP shortest paths and ECMP, BGP and VPN paths, MPLS TE and constrained (CSPF) paths.",
+    "description_commands": "Show commands that collect the OSPF and IS-IS LSDB on each supported vendor, ready to copy.",
+    "description_tlv": "OSPF, OSPFv3 and IS-IS LSAs, TLVs and sub-TLVs that Topolograph parses, including traffic engineering and segment routing.",
+    "description_api": "Topolograph REST API: Swagger schema, authorization and request examples for graphs, paths, events and BGP.",
+    "description_sdk": "Python SDK for Topolograph: upload LSDBs, query nodes, paths and events, and check the topology from scripts.",
+    "description_mcp": "Topolograph MCP server: OSPF, IS-IS and BGP topology data and path calculations as tools for AI agents.",
+    "description_agent": "AI agent over the Topolograph graph: questions about paths, failures and recent network changes in plain language.",
+    "description_export": "Export of watcher events to ELK or OpenSearch, Zabbix, webhooks and Slack.",
+    "description_community": "Where to ask questions, report bugs and suggest features: GitHub, Telegram and email."
   },
   "title": "Documentation",
   "nav_label": "Documentation sections",
