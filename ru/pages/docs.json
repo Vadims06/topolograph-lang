@@ -1,7 +1,24 @@
 {
   "_meta": {
     "title": "Документация",
-    "description": "Руководства, справочники и практикумы по Topolograph."
+    "description": "Руководства, справочники и практикумы по Topolograph.",
+    "description_start": "Что Topolograph делает с данными OSPF, IS-IS и BGP: кратчайшие пути, последствия отказов, мониторинг изменений и с чего начать.",
+    "description_upload": "Топология OSPF или IS-IS из LSDB одного роутера в каждой области: поддерживаемые вендоры, show-команды и мастер загрузки.",
+    "description_watcher": "Изменения OSPF, IS-IS и BGP в Topolograph в реальном времени через watcher по сессии GRE, BGP-LS или BMP.",
+    "description_docker": "Topolograph на собственном сервере через docker compose: переменные окружения, хранение данных и обновление.",
+    "description_rb-ospf": "Практикум по OSPF Watcher на лаборатории containerlab: по одному изменению за раз, проверка в логе watcher-а, в Monitoring, в SDK и у AI-агента.",
+    "description_rb-isis": "Практикум по IS-IS Watcher на лаборатории containerlab: изменения линков, префиксов и соседств в логе watcher-а, в Monitoring и в SDK, а также CSPF по уровням.",
+    "description_rb-srv6": "Практикум по SRv6 на лаборатории IS-IS: локаторы, End.X SID, списки SID и сжатие uSID с проверкой на роутере, в Topolograph, в SDK и у AI-агента.",
+    "description_rb-bgp": "Практикум по BGP: выбор лучшего пути, изменения маршрутов во времени, маршруты VPN и EVPN и разрешение BGP next hop через OSPF.",
+    "description_rb-path": "Расчёт путей по шагам: кратчайшие пути IGP и ECMP, пути BGP и VPN, MPLS TE и пути с ограничениями (CSPF).",
+    "description_commands": "Show-команды для сбора LSDB OSPF и IS-IS на каждом поддерживаемом вендоре, готовые к копированию.",
+    "description_tlv": "LSA, TLV и sub-TLV OSPF, OSPFv3 и IS-IS, которые разбирает Topolograph, включая traffic engineering и segment routing.",
+    "description_api": "REST API Topolograph: схема Swagger, авторизация и примеры запросов для графов, путей, событий и BGP.",
+    "description_sdk": "Python SDK для Topolograph: загрузка LSDB, запросы узлов, путей и событий и проверка топологии из скриптов.",
+    "description_mcp": "MCP-сервер Topolograph: данные топологии OSPF, IS-IS и BGP и расчёт путей как инструменты для AI-агентов.",
+    "description_agent": "AI-агент поверх графа Topolograph: вопросы о путях, отказах и недавних изменениях сети на обычном языке.",
+    "description_export": "Экспорт событий watcher-а в ELK или OpenSearch, Zabbix, вебхуки и Slack.",
+    "description_community": "Где задать вопрос, сообщить об ошибке и предложить идею: GitHub, Telegram и email."
   },
   "title": "Документация",
   "nav_label": "Разделы документации",

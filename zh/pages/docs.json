@@ -1,7 +1,24 @@
 {
   "_meta": {
     "title": "文档",
-    "description": "Topolograph 的指南、参考与使用说明。"
+    "description": "Topolograph 的指南、参考与使用说明。",
+    "description_start": "Topolograph 如何处理 OSPF、IS-IS 和 BGP 数据：最短路径、故障影响、变更监控，以及从哪里开始。",
+    "description_upload": "用每个区域一台路由器的 LSDB 构建 OSPF 或 IS-IS 拓扑：支持的厂商、show 命令和上传向导。",
+    "description_watcher": "通过基于 GRE、BGP-LS 或 BMP 会话的 watcher，将 OSPF、IS-IS 和 BGP 变化实时送入 Topolograph。",
+    "description_docker": "使用 docker compose 在自己的服务器上运行 Topolograph：环境变量、数据存储和升级。",
+    "description_rb-ospf": "基于 containerlab 实验环境的 OSPF Watcher 实操手册：每次一个受控变更，并在 watcher 日志、Monitoring、SDK 和 AI 智能体中核对。",
+    "description_rb-isis": "基于 containerlab 实验环境的 IS-IS Watcher 实操手册：在 watcher 日志、Monitoring 和 SDK 中核对链路、前缀和邻接变化，并包含按级别的 CSPF。",
+    "description_rb-srv6": "基于 IS-IS 实验环境的 SRv6 实操手册：locator、End.X SID、SID 列表和 uSID 压缩，在路由器、Topolograph、SDK 和 AI 智能体中核对。",
+    "description_rb-bgp": "BGP 实操手册：最佳路径选择、路由随时间的变化、VPN 和 EVPN 路由，以及通过 OSPF 解析 BGP 下一跳。",
+    "description_rb-path": "逐步讲解路径计算：IGP 最短路径和 ECMP、BGP 与 VPN 路径、MPLS TE 及约束路径（CSPF）。",
+    "description_commands": "在每个支持的厂商设备上采集 OSPF 和 IS-IS LSDB 的 show 命令，可直接复制。",
+    "description_tlv": "Topolograph 解析的 OSPF、OSPFv3 和 IS-IS LSA、TLV 与 sub-TLV，包括流量工程和分段路由。",
+    "description_api": "Topolograph REST API：Swagger 模式、授权以及图、路径、事件和 BGP 的请求示例。",
+    "description_sdk": "Topolograph 的 Python SDK：上传 LSDB，查询节点、路径和事件，并在脚本中检查拓扑。",
+    "description_mcp": "Topolograph MCP 服务器：将 OSPF、IS-IS 和 BGP 拓扑数据及路径计算作为 AI 智能体的工具。",
+    "description_agent": "基于 Topolograph 图的 AI 智能体：用自然语言询问路径、故障和近期网络变化。",
+    "description_export": "将 watcher 事件导出到 ELK 或 OpenSearch、Zabbix、Webhook 和 Slack。",
+    "description_community": "在哪里提问、报告缺陷和提出建议：GitHub、Telegram 和电子邮件。"
   },
   "title": "文档",
   "nav_label": "文档章节",

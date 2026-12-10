@@ -1,7 +1,24 @@
 {
   "_meta": {
     "title": "Documentation",
-    "description": "Guides, références et runbooks pour Topolograph."
+    "description": "Guides, références et runbooks pour Topolograph.",
+    "description_start": "Ce que fait Topolograph avec les données OSPF, IS-IS et BGP : plus courts chemins, impact des pannes, suivi des changements et par où commencer.",
+    "description_upload": "Topologie OSPF ou IS-IS à partir de la LSDB d'un routeur par zone : constructeurs pris en charge, commandes show et assistant d'import.",
+    "description_watcher": "Changements OSPF, IS-IS et BGP dans Topolograph en temps réel grâce à un watcher sur une session GRE, BGP-LS ou BMP.",
+    "description_docker": "Topolograph sur votre propre serveur avec docker compose : variables d'environnement, stockage des données et mise à jour.",
+    "description_rb-ospf": "Runbook OSPF Watcher sur un laboratoire containerlab : un changement contrôlé à la fois, vérifié dans le journal du watcher, Monitoring, le SDK et l'agent IA.",
+    "description_rb-isis": "Runbook IS-IS Watcher sur un laboratoire containerlab : changements de liens, de préfixes et d'adjacences vérifiés dans le journal du watcher, Monitoring et le SDK, ainsi que le CSPF par niveau.",
+    "description_rb-srv6": "Runbook SRv6 sur un laboratoire IS-IS : locators, End.X SID, listes de SID et compression uSID, vérifiés sur le routeur, dans Topolograph, le SDK et l'agent IA.",
+    "description_rb-bgp": "Runbook BGP : choix du meilleur chemin, évolution des routes dans le temps, routes VPN et EVPN, et next hop BGP résolu via OSPF.",
+    "description_rb-path": "Calcul de chemins pas à pas : plus courts chemins IGP et ECMP, chemins BGP et VPN, MPLS TE et chemins sous contraintes (CSPF).",
+    "description_commands": "Commandes show qui collectent la LSDB OSPF et IS-IS sur chaque constructeur pris en charge, prêtes à copier.",
+    "description_tlv": "LSA, TLV et sub-TLV OSPF, OSPFv3 et IS-IS que Topolograph analyse, y compris le traffic engineering et le segment routing.",
+    "description_api": "API REST de Topolograph : schéma Swagger, autorisation et exemples de requêtes pour les graphes, chemins, événements et BGP.",
+    "description_sdk": "SDK Python de Topolograph : import de LSDB, requêtes sur les nœuds, chemins et événements et vérification de la topologie depuis des scripts.",
+    "description_mcp": "Serveur MCP de Topolograph : données de topologie OSPF, IS-IS et BGP et calcul de chemins comme outils pour les agents IA.",
+    "description_agent": "Agent IA sur le graphe Topolograph : questions sur les chemins, les pannes et les changements récents du réseau en langage naturel.",
+    "description_export": "Export des événements du watcher vers ELK ou OpenSearch, Zabbix, webhooks et Slack.",
+    "description_community": "Où poser des questions, signaler des bugs et proposer des idées : GitHub, Telegram et email."
   },
   "title": "Documentation",
   "nav_label": "Sections de la documentation",
