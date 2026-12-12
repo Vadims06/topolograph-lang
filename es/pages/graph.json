@@ -521,6 +521,7 @@
   "cspf_affinity_srlg": "Affinity y SRLG",
   "cspf_setup_priority": "Prioridad de establecimiento",
   "cspf_level": "Nivel de IS-IS",
+  "path_topology": "Topología IS-IS",
   "cspf_level_both": "Ambos",
   "cspf_list_hint": "separados por comas",
   "paths_reason_srlg": "Excluir SRLG admite números enteros separados por comas.",

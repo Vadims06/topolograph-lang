@@ -525,6 +525,7 @@
   "cspf_affinity_srlg": "Affinity и SRLG",
   "cspf_setup_priority": "Приоритет setup",
   "cspf_level": "Уровень IS-IS",
+  "path_topology": "Топология IS-IS",
   "cspf_level_both": "Оба",
   "cspf_list_hint": "через запятую",
   "paths_reason_srlg": "Исключаемые SRLG - целые числа через запятую.",

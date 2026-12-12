@@ -521,6 +521,7 @@
   "cspf_affinity_srlg": "Affinity et SRLG",
   "cspf_setup_priority": "Priorité de setup",
   "cspf_level": "Niveau IS-IS",
+  "path_topology": "Topologie IS-IS",
   "cspf_level_both": "Les deux",
   "cspf_list_hint": "séparés par des virgules",
   "paths_reason_srlg": "Exclure SRLG accepte des nombres entiers séparés par des virgules.",
