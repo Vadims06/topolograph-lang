@@ -274,7 +274,7 @@
   "th_network": "网络",
   "th_terminated_nodes": "终结节点数量",
   "th_node_names": "节点名称",
-  "p_duplicated_example": "网络 10.0.0.0/24 终结于四个节点：172.16.1.2 与 172.26.1.2 直接相连，172.30.2.1 与 178.20.3.1 直接相连，但两组之间互不相连。",
+  "p_duplicated_example": "网络 10.0.0.0/24 终结于四个节点：172.16.1.2 与 172.26.1.2 直接相连，172.30.2.1 与 192.0.2.1 直接相连，但两组之间互不相连。",
 
   "h4_api": "API",
   "p_api_intro": "您可以使用喜欢的 NetDevOps 工具（Ansible、netmiko、Nornir、Topolograph SDK 等）通过 POST 请求将 OSPF 网络图上传至 Topolograph。上传后将获得与之前上传图的差异，具体包括：",
