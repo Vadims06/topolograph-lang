@@ -274,7 +274,7 @@
   "th_network": "Red",
   "th_terminated_nodes": "Número de nodos terminadores",
   "th_node_names": "Nombres de nodos",
-  "p_duplicated_example": "La red 10.0.0.0/24 está terminada en cuatro nodos: 172.16.1.2 y 172.26.1.2 están directamente conectados, 172.30.2.1 y 178.20.3.1 están directamente conectados, pero no entre sí.",
+  "p_duplicated_example": "La red 10.0.0.0/24 está terminada en cuatro nodos: 172.16.1.2 y 172.26.1.2 están directamente conectados, 172.30.2.1 y 192.0.2.1 están directamente conectados, pero no entre sí.",
 
   "h4_api": "API",
   "p_api_intro": "Puedes usar tu herramienta NetDevOps favorita (Ansible, netmiko, Nornir, Topolograph SDK, etc.) para subir el grafo de red OSPF a Topolograph mediante una solicitud POST. Una vez subido, recibirás la diferencia con los grafos subidos anteriormente, concretamente:",

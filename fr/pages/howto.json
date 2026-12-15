@@ -274,7 +274,7 @@
   "th_network": "Réseau",
   "th_terminated_nodes": "Nombre de nœuds terminaux",
   "th_node_names": "Noms de nœuds",
-  "p_duplicated_example": "Le réseau 10.0.0.0/24 est terminé sur quatre nœuds : 172.16.1.2, 172.26.1.2 et 172.30.2.1, 178.20.3.1 sont directement connectés, mais pas entre eux.",
+  "p_duplicated_example": "Le réseau 10.0.0.0/24 est terminé sur quatre nœuds : 172.16.1.2, 172.26.1.2 et 172.30.2.1, 192.0.2.1 sont directement connectés, mais pas entre eux.",
 
   "h4_api": "API",
   "p_api_intro": "Vous êtes libre de choisir votre outil NetDevOps préféré comme Ansible, netmiko, Nornir, SDK Topolograph, etc., et de charger votre graphe réseau OSPF dans Topolograph via une requête POST. Une fois le graphe chargé, vous obtenez la différence avec les graphes précédemment chargés, spécifiquement :",
