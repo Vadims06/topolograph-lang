@@ -1423,5 +1423,17 @@
   "ri_ref_r3": "`router2`（Level-1-2）和 `router6`（仅 Level-2）的邻居（第 5、7、8 节）",
   "ri_ref_r6": "仅 Level-2，通向 `router3` 的 LAN 上的 DIS；前缀和传输网段（第 6、8 节）",
   "ri_ref_note": "实验共有六台路由器；表中列出示例中提到的路由器。短横线表示示例中未出现该 System ID。watcher 名为 `lab-isis01`。",
-  "rs2_sdk_install": "SDK 示例需要 Python 包（`pip install topolograph-sdk`，版本 1.0.0 或更高；示例使用其 API）。示例用你自己的 API 令牌登录，该令牌在顶部菜单 API → 令牌（“设置”页，“API 令牌”标签页）中创建。第 2 步的 watcher 令牌不是 API 令牌：只有 watcher 使用它。"
+  "rs2_sdk_install": "SDK 示例需要 Python 包（`pip install topolograph-sdk`，版本 1.0.0 或更高；示例使用其 API）。示例用你自己的 API 令牌登录，该令牌在顶部菜单 API → 令牌（“设置”页，“API 令牌”标签页）中创建。第 2 步的 watcher 令牌不是 API 令牌：只有 watcher 使用它。",
+  "r_5120": "多拓扑：按拓扑的链路度量，IPv6 拓扑（MT 2）",
+  "r_8667": "SR-MPLS：SR 能力、SRLB、Prefix-SID、Adj-SID",
+  "r_8491": "Node MSD",
+  "r_9352": "SRv6：能力、locator、End 和 End.X SID",
+  "r_8986": "SID 行为：End、End.X、End.DT4、End.DT6、End.DT46",
+  "r_9800": "压缩的 SID 列表：NEXT-CSID 与 REPLACE-CSID flavor",
+  "r_8754": "Segment Routing 报头：Segment List、Segments Left、Last Entry、大小",
+  "r_evpn": "EVPN：VXLAN 上的 MAC/IP、Inclusive Multicast、Ethernet Segment 与 IP Prefix 路由",
+  "tlv_sr_cap": "Router Capability：SR 和 SRv6 sub-TLV",
+  "tlv_sr_adj": "Adj-SID、SRv6 End.X（TLV 22 的 sub-TLV）",
+  "tlv_sr_prefix": "Prefix-SID（TLV 135、236 的 sub-TLV 3）",
+  "tlv_srv6_loc": "SRv6 Locator、End SID"
 }

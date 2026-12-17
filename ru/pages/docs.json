@@ -1423,5 +1423,17 @@
   "ri_ref_r3": "Сосед `router2` (уровни 1 и 2) и `router6` (только уровень 2) (разделы 5, 7, 8)",
   "ri_ref_r6": "Только уровень 2, DIS в LAN к `router3`; префиксы и транзитный сегмент (разделы 6, 8)",
   "ri_ref_note": "В лаборатории шесть роутеров; в таблице указаны те, которые названы в примерах. Прочерк означает, что System ID в примерах не встречается. Watcher называется `lab-isis01`.",
-  "rs2_sdk_install": "Для примеров SDK нужен пакет Python (`pip install topolograph-sdk`, версия 1.0.0 и новее; примеры используют его API). Вход выполняется собственным API-токеном, который создаётся в верхнем меню API → Токен (страница Настройки, вкладка API-токены). Токен watcher из шага 2 не является API-токеном: его использует только watcher."
+  "rs2_sdk_install": "Для примеров SDK нужен пакет Python (`pip install topolograph-sdk`, версия 1.0.0 и новее; примеры используют его API). Вход выполняется собственным API-токеном, который создаётся в верхнем меню API → Токен (страница Настройки, вкладка API-токены). Токен watcher из шага 2 не является API-токеном: его использует только watcher.",
+  "r_5120": "Мультитопология: метрики линков по топологиям, топология IPv6 (MT 2)",
+  "r_8667": "SR-MPLS: возможности SR, SRLB, Prefix-SID, Adj-SID",
+  "r_8491": "Node MSD",
+  "r_9352": "SRv6: возможности, локаторы, SID End и End.X",
+  "r_8986": "Поведения SID: End, End.X, End.DT4, End.DT6, End.DT46",
+  "r_9800": "Сжатые списки SID: флаворы NEXT-CSID и REPLACE-CSID",
+  "r_8754": "Заголовок Segment Routing: Segment List, Segments Left, Last Entry, размер",
+  "r_evpn": "EVPN: маршруты MAC/IP, Inclusive Multicast, Ethernet Segment и IP Prefix поверх VXLAN",
+  "tlv_sr_cap": "Router Capability: sub-TLV SR и SRv6",
+  "tlv_sr_adj": "Adj-SID, SRv6 End.X (sub-TLV 22)",
+  "tlv_sr_prefix": "Prefix-SID (sub-TLV 3 для 135, 236)",
+  "tlv_srv6_loc": "Локатор SRv6, SID End"
 }

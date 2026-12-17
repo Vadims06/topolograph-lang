@@ -1423,5 +1423,17 @@
   "ri_ref_r3": "Vizinho de `router2` (nível 1-2) e de `router6` (somente nível 2) (seções 5, 7, 8)",
   "ri_ref_r6": "Somente nível 2, DIS da LAN em direção a `router3`; prefixos e segmento de trânsito (seções 6, 8)",
   "ri_ref_note": "O laboratório tem seis roteadores; a tabela lista os que os exemplos citam. Um hífen indica que o System ID não aparece nos exemplos. O watcher é `lab-isis01`.",
-  "rs2_sdk_install": "Os exemplos do SDK precisam do pacote Python (`pip install topolograph-sdk`, versão 1.0.0 ou posterior; os exemplos usam sua API). Eles se autenticam com o seu próprio token de API, criado no menu superior API → Token (página Configurações, aba Tokens de API). O token do watcher do passo 2 não é um token de API: só o watcher o usa."
+  "rs2_sdk_install": "Os exemplos do SDK precisam do pacote Python (`pip install topolograph-sdk`, versão 1.0.0 ou posterior; os exemplos usam sua API). Eles se autenticam com o seu próprio token de API, criado no menu superior API → Token (página Configurações, aba Tokens de API). O token do watcher do passo 2 não é um token de API: só o watcher o usa.",
+  "r_5120": "Multi-topologia: métricas de link por topologia, a topologia IPv6 (MT 2)",
+  "r_8667": "SR-MPLS: capacidades de SR, SRLB, Prefix-SID, Adj-SID",
+  "r_8491": "Node MSD",
+  "r_9352": "SRv6: capacidades, locators, SIDs End e End.X",
+  "r_8986": "Comportamentos de SID: End, End.X, End.DT4, End.DT6, End.DT46",
+  "r_9800": "Listas de SIDs comprimidas: flavors NEXT-CSID e REPLACE-CSID",
+  "r_8754": "Cabeçalho Segment Routing: Segment List, Segments Left, Last Entry, tamanho",
+  "r_evpn": "EVPN: rotas MAC/IP, Inclusive Multicast, Ethernet Segment e IP Prefix sobre VXLAN",
+  "tlv_sr_cap": "Router Capability: sub-TLVs de SR e SRv6",
+  "tlv_sr_adj": "Adj-SID, SRv6 End.X (sub-TLVs de 22)",
+  "tlv_sr_prefix": "Prefix-SID (sub-TLV 3 de 135, 236)",
+  "tlv_srv6_loc": "Locator SRv6, SID End"
 }
