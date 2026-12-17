@@ -1,0 +1,28 @@
+{
+  "_meta": {
+    "title": "激活 - Topolograph"
+  },
+  "heading": "激活",
+  "state_none": "未激活",
+  "state_active": "有效期至 {until}",
+  "state_refused": "激活码被拒绝：{reason}",
+  "features": "功能：{features}",
+  "profile": "配置：{profile}",
+  "installation_id": "安装 ID",
+  "request": "激活请求",
+  "copy": "复制",
+  "code": "激活码",
+  "activate": "激活",
+  "refusal_damaged": "激活码已损坏或适用于其他版本。请重新完整复制。",
+  "refusal_not_topolograph": "此激活码不是由 Topolograph 签发的。",
+  "refusal_other_installation": "此激活码是为另一个安装签发的。",
+  "refusal_clock_behind": "服务器时钟落后于激活码。请检查服务器时间。",
+  "refusal_ended": "此激活码已过期。请获取新的激活码。",
+  "refusal_newer_installed": "已安装更新的激活码。",
+  "refusal_request_expired": "激活请求已过期。请重新复制。",
+  "feature_watchers": "Watcher",
+  "feature_te_tunnels": "TE 隧道",
+  "feature_sso": "通过组织的身份提供商登录",
+  "profile_online": "在线服务",
+  "profile_self_hosted": "自托管"
+}

@@ -1,0 +1,28 @@
+{
+  "_meta": {
+    "title": "Ativação - Topolograph"
+  },
+  "heading": "Ativação",
+  "state_none": "Não ativado",
+  "state_active": "Ativo até {until}",
+  "state_refused": "Código de ativação recusado: {reason}",
+  "features": "Recursos: {features}",
+  "profile": "Perfil: {profile}",
+  "installation_id": "ID da instalação",
+  "request": "Solicitação de ativação",
+  "copy": "Copiar",
+  "code": "Código de ativação",
+  "activate": "Ativar",
+  "refusal_damaged": "O código de ativação está danificado ou foi emitido para outra versão. Copie-o novamente por inteiro.",
+  "refusal_not_topolograph": "Este código de ativação não foi emitido pela Topolograph.",
+  "refusal_other_installation": "Este código de ativação foi emitido para outra instalação.",
+  "refusal_clock_behind": "O relógio do servidor está atrasado em relação ao código de ativação. Verifique a hora do servidor.",
+  "refusal_ended": "Este código de ativação expirou. Obtenha um novo.",
+  "refusal_newer_installed": "Já está instalado um código de ativação mais recente.",
+  "refusal_request_expired": "A solicitação de ativação expirou. Copie uma nova.",
+  "feature_watchers": "Watchers",
+  "feature_te_tunnels": "Túneis TE",
+  "feature_sso": "Login pelo provedor da organização",
+  "profile_online": "Serviço online",
+  "profile_self_hosted": "Hospedagem própria"
+}
