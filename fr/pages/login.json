@@ -1,5 +1,7 @@
 {
   "heading": "Connexion",
+  "via_oidc": "Se connecter via le fournisseur de l'organisation",
+  "oidc_provider": "Fournisseur : {name}",
   "via_google": "Se connecter avec Google",
   "via_github": "Se connecter avec GitHub",
   "via_yandex": "Se connecter avec Yandex",

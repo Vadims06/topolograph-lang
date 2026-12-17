@@ -1,5 +1,7 @@
 {
   "heading": "Вход",
+  "via_oidc": "Войти через провайдера организации",
+  "oidc_provider": "Провайдер: {name}",
   "via_google": "Войти через Google",
   "via_github": "Войти через GitHub",
   "via_yandex": "Войти через Яндекс",

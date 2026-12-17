@@ -1,5 +1,7 @@
 {
   "heading": "登录",
+  "via_oidc": "通过组织的身份提供商登录",
+  "oidc_provider": "提供商：{name}",
   "via_google": "通过 Google 登录",
   "via_github": "通过 GitHub 登录",
   "via_yandex": "通过 Yandex 登录",
