@@ -91,8 +91,6 @@
   "watcher_button": "Подключить watcher",
   "watcher_enterprise": "Watcher доступен на topolograph.com (Online).",
   "watcher_editions": "Self-hosted и Online",
-  "commands_filter": "Вендор или протокол",
-  "commands_filter_label": "Фильтр команд",
   "commands_none": "Нет подходящих вендоров или протоколов.",
   "col_vendor": "Вендор",
   "col_protocol": "Протокол",
