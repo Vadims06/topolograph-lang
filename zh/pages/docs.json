@@ -1048,7 +1048,7 @@
   "rs7_wlog_badge": "L2",
   "rsx_log_usid": "{\"@timestamp\":1797519181.5236633,\"algorithm\":0,\"area_num\":\"49.0001\",\"asn\":\"65100\",\"attribute\":\"end_sids\",\"event_detected_by\":\"router3\",\"event_name\":\"srv6_locator\",\"event_object\":\"fc00:0:3::/48\",\"event_status\":\"changed\",\"graph_time\":\"17Dec2026_14h52m06s_7_hosts_gre_lab-isis01\",\"item\":{\"algorithm\":0,\"end_sids\":[{\"behavior\":43,\"sid\":\"fc00:0:3::\",\"structure\":{\"argument\":0,\"block\":32,\"function\":0,\"node\":16}}],\"flags\":0,\"metric\":0,\"mt_id\":2,\"prefix\":\"fc00:0:3::/48\"},\"level_number\":\"2\",\"mt_id\":2,\"new_value\":\"fc00:0:3:: End with NEXT-CSID 32/16/0/0\",\"object_status\":\"changed\",\"old_value\":\"fc00:0:3:: End 32/16/16/0\",\"protocol\":\"isis\",\"sesid\":\"df87d1a5-8145-41ba-9f9d-e02b15373e0f\",\"srcid\":\"1111.0a14.1e02\",\"watcher_name\":\"lab-isis01\",\"watcher_time\":\"2026-12-17T14:53:01.523Z\"}",
   "rs7_mon_sum": "每台路由器的 SRv6 locator 行",
-  "rs7_mon_path": "在监控页面点击 `lab-isis01` 所在行，打开时钟按钮（时间范围），把起始设为 `2026-12-17T14:52:57Z`、结束设为 `2026-12-17T14:53:34Z`，再点击应用范围。SR 标签列出 SRv6 事件。每个 locator 的 End SID 在每个层级对应一个状态为 `changed` 的 `SRv6 locator` 事件（End 变为 End with NEXT-CSID）；每个 End.X 以 `Down` 和 `Up` 一对事件出现，其中部分行在 watcher 日志中以相同内容重复出现。",
+  "rs7_mon_path": "在监控页面点击 `lab-isis01` 所在行，打开时钟按钮（时间范围），把起始设为 `2026-12-17T14:52:57Z`、结束设为 `2026-12-17T14:53:34Z`，再点击应用范围。SR 标签列出 SRv6 事件。每个 locator 的 End SID 在每个层级对应一个状态为 `changed` 的 `SRv6 locator` 事件（End 变为 End with NEXT-CSID）；每个 End.X 以 `Down` 和 `Up` 一对事件出现。",
   "rs7_sdk_sum": "严格列表由三个地址缩减为一个",
   "rs7_sdk_badge": "56 B -> 0 B",
   "rs7_sdk_note": "更改前，压缩后的严格列表与普通列表相同；更改后，一个地址 `fc00:0:1:2:3:3:6:0` 就承载三个 SID。",
