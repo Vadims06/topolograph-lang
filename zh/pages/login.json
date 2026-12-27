@@ -20,5 +20,20 @@
   "mfa_prompt": "身份验证器应用中的验证码或恢复代码",
   "mfa_confirm": "确认",
   "mfa_wrong": "验证码未通过。应用的验证码取决于手机时钟，时间应设置为自动。",
-  "mfa_wait": "尝试次数过多。{seconds} 秒后可再次尝试。"
+  "mfa_wait": "尝试次数过多。{seconds} 秒后可再次尝试。",
+  "forgot_link": "忘记密码？",
+  "forgot_heading": "新密码",
+  "forgot_send": "发送验证码",
+  "forgot_sent": "如果 {login} 有使用密码的账户，验证码已发送到邮箱",
+  "forgot_code": "邮件中的验证码",
+  "forgot_new": "新密码，{min} 到 {max} 个字符",
+  "forgot_repeat": "再次输入新密码",
+  "forgot_revoke_tokens": "撤销 API 令牌，watcher 继续运行",
+  "forgot_resend_in": "{time} 后可发送新验证码",
+  "forgot_resend": "发送新验证码",
+  "forgot_submit": "修改密码",
+  "forgot_wrong_code": "验证码错误或已过期",
+  "forgot_mismatch": "两次输入的密码不一致",
+  "forgot_changed": "密码已修改。如果他人知道过旧密码，建议检查 API 令牌、共享访问、告警和 watcher",
+  "forgot_changed_revoked": "密码已修改。此账户的邮箱此前未经确认，因此所有令牌（包括 watcher 令牌）以及图的共享访问权限均已撤销"
 }

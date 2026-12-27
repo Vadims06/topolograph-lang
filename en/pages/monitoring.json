@@ -65,5 +65,7 @@
   "watchers_access_email_not_verified_title": "Verified email needed",
   "watchers_access_email_not_verified_text": "Watchers need a verified email. Get a code by email to confirm it.",
   "email_code_subject": "Topolograph email code",
-  "email_code_body": "Your Topolograph code: {code}\nIt is valid for {minutes} minutes."
+  "email_code_body": "Your Topolograph code: {code}\nIt is valid for {minutes} minutes.",
+  "password_reset_subject": "Topolograph code for a new password",
+  "password_reset_body": "Your code to set a new Topolograph password: {code}. It is valid for {minutes} minutes. If you did not ask for it, ignore this email, your password stays the same."
 }

@@ -20,5 +20,20 @@
   "mfa_prompt": "Código de la aplicación de autenticación o código de recuperación",
   "mfa_confirm": "Confirmar",
   "mfa_wrong": "El código no se acepta. El código de la aplicación depende del reloj del teléfono, que debe ajustarse automáticamente.",
-  "mfa_wait": "Demasiados intentos. Próximo intento en {seconds} s."
+  "mfa_wait": "Demasiados intentos. Próximo intento en {seconds} s.",
+  "forgot_link": "¿Olvidaste la contraseña?",
+  "forgot_heading": "Contraseña nueva",
+  "forgot_send": "Enviar código",
+  "forgot_sent": "Si hay una cuenta con contraseña para {login}, se ha enviado un código al correo",
+  "forgot_code": "Código del correo",
+  "forgot_new": "Contraseña nueva, de {min} a {max} caracteres",
+  "forgot_repeat": "Repetir la contraseña nueva",
+  "forgot_revoke_tokens": "Revocar los tokens de API, los watchers siguen funcionando",
+  "forgot_resend_in": "Enviar un código nuevo en {time}",
+  "forgot_resend": "Enviar un código nuevo",
+  "forgot_submit": "Cambiar contraseña",
+  "forgot_wrong_code": "Código incorrecto o caducado",
+  "forgot_mismatch": "Las contraseñas no coinciden",
+  "forgot_changed": "Contraseña cambiada. Si otra persona la conocía, conviene revisar los tokens de API, el acceso compartido, las alertas y los watchers",
+  "forgot_changed_revoked": "Contraseña cambiada. El correo de esta cuenta no estaba confirmado, por eso se han revocado todos los tokens, incluidos los de los watchers, y el acceso compartido a los grafos"
 }

@@ -20,5 +20,20 @@
   "mfa_prompt": "Code from the authenticator app or a recovery code",
   "mfa_confirm": "Confirm",
   "mfa_wrong": "The code is not accepted. The app's code depends on the phone's clock, which should be set automatically.",
-  "mfa_wait": "Too many attempts. Next attempt in {seconds} s."
+  "mfa_wait": "Too many attempts. Next attempt in {seconds} s.",
+  "forgot_link": "Forgot password?",
+  "forgot_heading": "New password",
+  "forgot_send": "Send code",
+  "forgot_sent": "If there is an account with a password for {login}, a code has been sent to the email",
+  "forgot_code": "Code from the email",
+  "forgot_new": "New password, {min} to {max} characters",
+  "forgot_repeat": "Repeat the new password",
+  "forgot_revoke_tokens": "Revoke API tokens, watchers keep working",
+  "forgot_resend_in": "Send a new code in {time}",
+  "forgot_resend": "Send a new code",
+  "forgot_submit": "Change password",
+  "forgot_wrong_code": "Wrong or expired code",
+  "forgot_mismatch": "The passwords do not match",
+  "forgot_changed": "Password changed. If someone else knew it, check your API tokens, shared access, alerts and watchers",
+  "forgot_changed_revoked": "Password changed. The email address of this account was not confirmed, so all tokens, including watcher tokens, and shared access to graphs were revoked"
 }
