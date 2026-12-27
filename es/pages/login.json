@@ -16,5 +16,9 @@
   "error_sign_in_required": "Inicie sesión para continuar.",
   "error_provider_failed": "No se pudo iniciar sesión con el proveedor. Inténtelo de nuevo o use una cuenta local.",
   "error_provider_unavailable": "Este proveedor de inicio de sesión no está disponible.",
-  "error_session_unavailable": "No se pudo cargar el formulario de inicio de sesión. Recargue la página para intentarlo de nuevo."
+  "error_session_unavailable": "No se pudo cargar el formulario de inicio de sesión. Recargue la página para intentarlo de nuevo.",
+  "mfa_prompt": "Código de la aplicación de autenticación o código de recuperación",
+  "mfa_confirm": "Confirmar",
+  "mfa_wrong": "El código no se acepta. El código de la aplicación depende del reloj del teléfono, que debe ajustarse automáticamente.",
+  "mfa_wait": "Demasiados intentos. Próximo intento en {seconds} s."
 }

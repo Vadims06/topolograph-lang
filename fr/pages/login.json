@@ -16,5 +16,9 @@
   "error_sign_in_required": "Connectez-vous pour continuer.",
   "error_provider_failed": "La connexion via le fournisseur a échoué. Réessayez ou utilisez un compte local.",
   "error_provider_unavailable": "Ce fournisseur de connexion n'est pas disponible.",
-  "error_session_unavailable": "Le formulaire de connexion n'a pas pu se charger. Rechargez la page pour réessayer."
+  "error_session_unavailable": "Le formulaire de connexion n'a pas pu se charger. Rechargez la page pour réessayer.",
+  "mfa_prompt": "Code de l’application d’authentification ou code de récupération",
+  "mfa_confirm": "Confirmer",
+  "mfa_wrong": "Le code n’est pas accepté. Le code de l’application dépend de l’horloge du téléphone, qui doit être réglée automatiquement.",
+  "mfa_wait": "Trop de tentatives. Prochaine tentative dans {seconds} s."
 }

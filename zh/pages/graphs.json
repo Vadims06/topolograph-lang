@@ -236,5 +236,6 @@
   "wizard_sum_merge": "不同 LSDB 中 Router ID 相同的路由器合并为一个节点,例如 area 0 与 area 1 之间的 ABR。未解析出任何内容的 LSDB 不会进入图。",
   "wizard_build": "用 {count} 份 LSDB 构建图",
   "wizard_parsing_many": "正在解析 {count} 份 LSDB",
-  "wizard_parsing_many_text": "图会自动打开,通常只需几秒。"
+  "wizard_parsing_many_text": "图会自动打开,通常只需几秒。",
+  "sign_in_again": "此操作需要重新登录。"
 }
