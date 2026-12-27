@@ -65,5 +65,7 @@
   "watchers_access_email_not_verified_title": "需要已验证的邮箱",
   "watchers_access_email_not_verified_text": "watcher 需要已验证的邮箱。可通过邮件获取验证码进行确认。",
   "email_code_subject": "Topolograph 邮箱验证码",
-  "email_code_body": "您的 Topolograph 验证码：{code}\n有效期 {minutes} 分钟。"
+  "email_code_body": "您的 Topolograph 验证码：{code}\n有效期 {minutes} 分钟。",
+  "password_reset_subject": "Topolograph 新密码验证码",
+  "password_reset_body": "用于设置 Topolograph 新密码的验证码：{code}。有效期 {minutes} 分钟。如果不是您本人申请，请忽略此邮件，密码保持不变。"
 }

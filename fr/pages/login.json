@@ -20,5 +20,20 @@
   "mfa_prompt": "Code de l’application d’authentification ou code de récupération",
   "mfa_confirm": "Confirmer",
   "mfa_wrong": "Le code n’est pas accepté. Le code de l’application dépend de l’horloge du téléphone, qui doit être réglée automatiquement.",
-  "mfa_wait": "Trop de tentatives. Prochaine tentative dans {seconds} s."
+  "mfa_wait": "Trop de tentatives. Prochaine tentative dans {seconds} s.",
+  "forgot_link": "Mot de passe oublié ?",
+  "forgot_heading": "Nouveau mot de passe",
+  "forgot_send": "Envoyer le code",
+  "forgot_sent": "S’il existe un compte avec mot de passe pour {login}, un code a été envoyé par e-mail",
+  "forgot_code": "Code reçu par e-mail",
+  "forgot_new": "Nouveau mot de passe, de {min} à {max} caractères",
+  "forgot_repeat": "Nouveau mot de passe, encore une fois",
+  "forgot_revoke_tokens": "Révoquer les jetons d’API, les watchers continuent de fonctionner",
+  "forgot_resend_in": "Envoyer un nouveau code dans {time}",
+  "forgot_resend": "Envoyer un nouveau code",
+  "forgot_submit": "Changer le mot de passe",
+  "forgot_wrong_code": "Code incorrect ou expiré",
+  "forgot_mismatch": "Les mots de passe ne correspondent pas",
+  "forgot_changed": "Mot de passe changé. Si une autre personne le connaissait, il convient de vérifier les jetons d’API, les accès partagés, les alertes et les watchers",
+  "forgot_changed_revoked": "Mot de passe changé. L’adresse e-mail de ce compte n’était pas confirmée, tous les jetons, y compris ceux des watchers, et les accès partagés aux graphes ont donc été révoqués"
 }

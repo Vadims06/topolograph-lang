@@ -65,5 +65,7 @@
   "watchers_access_email_not_verified_title": "É preciso um e-mail verificado",
   "watchers_access_email_not_verified_text": "Os watchers precisam de um e-mail verificado. Receba um código por e-mail para confirmá-lo.",
   "email_code_subject": "Código de e-mail do Topolograph",
-  "email_code_body": "Seu código do Topolograph: {code}\nEle é válido por {minutes} minutos."
+  "email_code_body": "Seu código do Topolograph: {code}\nEle é válido por {minutes} minutos.",
+  "password_reset_subject": "Código do Topolograph para uma nova senha",
+  "password_reset_body": "Seu código para definir uma nova senha do Topolograph: {code}. Ele é válido por {minutes} minutos. Se você não o pediu, ignore este e-mail, sua senha continua a mesma."
 }

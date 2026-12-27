@@ -69,5 +69,7 @@
   "watchers_access_email_not_verified_title": "Нужна подтверждённая почта",
   "watchers_access_email_not_verified_text": "Watcher-ам нужна подтверждённая почта: код для подтверждения приходит на неё письмом.",
   "email_code_subject": "Код подтверждения почты Topolograph",
-  "email_code_body": "Ваш код Topolograph: {code}\nКод действует {minutes} минут."
+  "email_code_body": "Ваш код Topolograph: {code}\nКод действует {minutes} минут.",
+  "password_reset_subject": "Код для нового пароля Topolograph",
+  "password_reset_body": "Код для нового пароля Topolograph: {code}\nКод действует {minutes} минут. Если вы его не запрашивали, письмо можно не учитывать: пароль останется прежним."
 }
