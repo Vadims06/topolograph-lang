@@ -236,5 +236,6 @@
   "wizard_sum_merge": "Roteadores com o mesmo Router ID de LSDB diferentes viram um único nó, por exemplo um ABR entre a área 0 e a área 1. Uma LSDB que não traz nada não entra no grafo.",
   "wizard_build": "Construir grafo com {count} LSDB",
   "wizard_parsing_many": "Analisando {count} LSDB",
-  "wizard_parsing_many_text": "O grafo abre sozinho, normalmente em alguns segundos."
+  "wizard_parsing_many_text": "O grafo abre sozinho, normalmente em alguns segundos.",
+  "sign_in_again": "Isto exige um novo login."
 }

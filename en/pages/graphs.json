@@ -236,5 +236,6 @@
   "wizard_sum_merge": "Routers with the same Router ID from different LSDB become one node, for example an ABR between area 0 and area 1. An LSDB that gives nothing does not enter the graph.",
   "wizard_build": "Build graph from {count} LSDB",
   "wizard_parsing_many": "Parsing {count} LSDB",
-  "wizard_parsing_many_text": "The graph opens by itself, usually within seconds."
+  "wizard_parsing_many_text": "The graph opens by itself, usually within seconds.",
+  "sign_in_again": "This needs a new sign-in."
 }

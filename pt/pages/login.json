@@ -16,5 +16,9 @@
   "error_sign_in_required": "Entre para continuar.",
   "error_provider_failed": "Falha ao entrar pelo provedor. Tente novamente ou use uma conta local.",
   "error_provider_unavailable": "Este provedor de login não está disponível.",
-  "error_session_unavailable": "Não foi possível carregar o formulário de login. Recarregue a página para tentar novamente."
+  "error_session_unavailable": "Não foi possível carregar o formulário de login. Recarregue a página para tentar novamente.",
+  "mfa_prompt": "Código do aplicativo autenticador ou código de recuperação",
+  "mfa_confirm": "Confirmar",
+  "mfa_wrong": "O código não foi aceito. O código do aplicativo depende do relógio do telefone, que deve ser ajustado automaticamente.",
+  "mfa_wait": "Muitas tentativas. Próxima tentativa em {seconds} s."
 }
