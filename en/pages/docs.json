@@ -91,8 +91,6 @@
   "watcher_button": "Connect a watcher",
   "watcher_enterprise": "Watchers are available on topolograph.com (Online).",
   "watcher_editions": "Self-hosted and Online",
-  "commands_filter": "Vendor or protocol",
-  "commands_filter_label": "Filter commands",
   "commands_none": "No vendor or protocol matches.",
   "col_vendor": "Vendor",
   "col_protocol": "Protocol",

@@ -91,8 +91,6 @@
   "watcher_button": "连接 watcher",
   "watcher_enterprise": "Watcher 可在 topolograph.com（Online）上使用。",
   "watcher_editions": "Self-hosted 与 Online",
-  "commands_filter": "厂商或协议",
-  "commands_filter_label": "筛选命令",
   "commands_none": "没有匹配的厂商或协议。",
   "col_vendor": "厂商",
   "col_protocol": "协议",
