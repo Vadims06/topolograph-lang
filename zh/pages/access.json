@@ -266,6 +266,8 @@
   "mfa_new_codes": "新的恢复代码",
   "mfa_wrong": "验证码未通过。应用的验证码取决于手机时钟，时间应设置为自动。",
   "mfa_wait": "尝试次数过多。{seconds} 秒后可再次尝试。",
+  "demo_title": "演示图",
+  "demo_title_isis_srv6": "IS-IS SRv6 演示图",
   "sign_in_again": "此操作需要重新登录。",
   "copied": "已复制"
 }
