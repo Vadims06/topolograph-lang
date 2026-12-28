@@ -2,7 +2,7 @@
   "heading": "Registro",
   "email_label": "Correo electrónico",
   "email_placeholder": "Correo electrónico",
-  "email_help": "Usa una dirección que puedas abrir: es tu usuario, y los watchers de topolograph.com necesitan confirmarla con un código enviado a ella.",
+  "email_help": "Una dirección de correo actual: es tu usuario. En topolograph.com, al confirmar el correo se abren las funciones ampliadas: los watchers y un código de activación para un Topolograph self-hosted.",
   "valid_feedback": "¡Un placer conocerte!",
   "invalid_feedback": "Por favor, indica un correo electrónico.",
   "password_label": "Contraseña",

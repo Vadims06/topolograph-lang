@@ -2,7 +2,7 @@
   "heading": "Регистрация",
   "email_label": "Эл. почта",
   "email_placeholder": "Эл. почта",
-  "email_help": "Лучше указать существующий адрес: это ваш логин, а watcher-ам на topolograph.com нужно подтверждение адреса кодом из письма.",
+  "email_help": "Актуальный адрес почты: это ваш логин. На topolograph.com после подтверждения почты становится доступен расширенный функционал: watcher-ы и активационный код для self-hosted Topolograph.",
   "valid_feedback": "Приятно познакомиться!",
   "invalid_feedback": "Пожалуйста, укажите эл. почту.",
   "password_label": "Пароль",
