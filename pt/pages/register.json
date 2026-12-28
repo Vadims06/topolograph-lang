@@ -2,7 +2,7 @@
   "heading": "Cadastro",
   "email_label": "E-mail",
   "email_placeholder": "E-mail",
-  "email_help": "Use um endereço que você consiga abrir: ele é o seu login, e os watchers no topolograph.com exigem a confirmação com um código enviado a ele.",
+  "email_help": "Um endereço de e-mail atual: ele é o seu login. No topolograph.com, a confirmação do e-mail abre as funções estendidas: os watchers e um código de ativação para um Topolograph self-hosted.",
   "valid_feedback": "Prazer em conhecê-lo!",
   "invalid_feedback": "Por favor, informe um e-mail.",
   "password_label": "Senha",
