@@ -266,6 +266,8 @@
   "mfa_new_codes": "Novos códigos de recuperação",
   "mfa_wrong": "O código não foi aceito. O código do aplicativo depende do relógio do telefone, que deve ser ajustado automaticamente.",
   "mfa_wait": "Muitas tentativas. Próxima tentativa em {seconds} s.",
+  "demo_title": "Grafo de demonstração",
+  "demo_title_isis_srv6": "Grafo de demonstração IS-IS SRv6",
   "sign_in_again": "Isto exige um novo login.",
   "copied": "Copiado"
 }

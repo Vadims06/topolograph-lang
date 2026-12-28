@@ -266,6 +266,8 @@
   "mfa_new_codes": "New recovery codes",
   "mfa_wrong": "The code is not accepted. The app's code depends on the phone's clock, which should be set automatically.",
   "mfa_wait": "Too many attempts. Next attempt in {seconds} s.",
+  "demo_title": "Demo graph",
+  "demo_title_isis_srv6": "IS-IS SRv6 demo",
   "sign_in_again": "This needs a new sign-in.",
   "copied": "Copied"
 }

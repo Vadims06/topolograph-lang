@@ -266,6 +266,8 @@
   "mfa_new_codes": "Nouveaux codes de récupération",
   "mfa_wrong": "Le code n’est pas accepté. Le code de l’application dépend de l’horloge du téléphone, qui doit être réglée automatiquement.",
   "mfa_wait": "Trop de tentatives. Prochaine tentative dans {seconds} s.",
+  "demo_title": "Graphe de démonstration",
+  "demo_title_isis_srv6": "Graphe de démonstration IS-IS SRv6",
   "sign_in_again": "Une nouvelle connexion est nécessaire pour cela.",
   "copied": "Copié"
 }
