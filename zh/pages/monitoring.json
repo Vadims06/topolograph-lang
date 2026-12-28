@@ -25,6 +25,8 @@
   "graph_link": "图 ›",
   "no_graph": "暂无图",
   "empty": "还没有 watcher。",
+  "empty_not_activated": "{link}后，即可使用事件历史和监控。",
+  "activation_link": "激活此服务器",
   "no_match": "没有与搜索匹配的 watcher。",
   "load_failed": "无法加载列表",
   "retry": "重试",
