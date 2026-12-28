@@ -2,7 +2,6 @@
   "_meta": {
     "title": "Activación - Topolograph"
   },
-  "heading": "Activación",
   "state_none": "No activado",
   "state_active": "Activo hasta {until}",
   "state_refused": "Código de activación rechazado: {reason}",

@@ -2,7 +2,6 @@
   "_meta": {
     "title": "激活 - Topolograph"
   },
-  "heading": "激活",
   "state_none": "未激活",
   "state_active": "有效期至 {until}",
   "state_refused": "激活码被拒绝：{reason}",
