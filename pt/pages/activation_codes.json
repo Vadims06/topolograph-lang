@@ -14,5 +14,7 @@
   "email_unverified": "Confirme seu e-mail para obter um código de ativação.",
   "issuer_unavailable": "Não é possível emitir códigos de ativação agora; a emissão será retomada mais tarde.",
   "sign_in_again": "Isto exige um novo login.",
-  "refusal_request_expired": "A solicitação de ativação expirou. Copie uma nova."
+  "refusal_request_expired": "A solicitação de ativação expirou. Copie uma nova.",
+  "refusal_request_damaged": "A solicitação de ativação está danificada. Copie-a novamente por inteiro.",
+  "refusal_request_used": "Esta solicitação de ativação já foi usada. Copie uma nova."
 }
