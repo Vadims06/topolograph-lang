@@ -60,6 +60,7 @@
   "watchers_access_active_title": "Watcher access until {date}.",
   "watchers_access_active_soon_text": "Renew it to keep your watchers running.",
   "watchers_access_ended_title": "Watcher access ended on {date}. Watchers have stopped; their graphs and events are deleted on {deletion_date}.",
+  "watchers_access_ended_kept_title": "Watcher access ended on {date}. Watchers have stopped.",
   "watchers_access_renew_button": "Renew access",
   "watchers_access_renew_failed": "Unable to renew watcher access",
   "watchers_access_email_not_verified_title": "Verified email needed",
