@@ -25,6 +25,8 @@
   "graph_link": "grafo ›",
   "no_graph": "aún sin grafo",
   "empty": "Aún no hay watchers.",
+  "empty_not_activated": "El historial de eventos y la monitorización están disponibles tras la {link}.",
+  "activation_link": "activación de este servidor",
   "no_match": "Ningún watcher coincide con la búsqueda.",
   "load_failed": "No se pudo cargar la lista",
   "retry": "Reintentar",

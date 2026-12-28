@@ -25,6 +25,8 @@
   "graph_link": "граф ›",
   "no_graph": "графа ещё нет",
   "empty": "Watchers пока нет.",
+  "empty_not_activated": "История событий и мониторинг доступны после {link}.",
+  "activation_link": "активации этого сервера",
   "no_match": "Нет watcher под поиск.",
   "load_failed": "Не удалось загрузить список",
   "retry": "Повторить",

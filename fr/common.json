@@ -183,7 +183,6 @@
   "kind_filter_srv6_locator_up": "Locator Up",
   "kind_filter_srv6_end_x": "End.X",
   "event_kind_filter": "Types d'événements",
-  "history_online_note": "L'historique des événements et la supervision nécessitent des watchers : activez ce serveur avec un code gratuit ou utilisez {link}.",
   "agent_title": "Agent IA Topolograph",
   "agent_open": "Interroger l'agent sur le réseau",
   "agent_mon_button": "Agent IA : expliquer les événements",
