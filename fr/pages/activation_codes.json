@@ -14,5 +14,7 @@
   "email_unverified": "Confirmez votre e-mail pour obtenir un code d'activation.",
   "issuer_unavailable": "Aucun code d'activation ne peut être émis pour le moment ; l'émission reprendra plus tard.",
   "sign_in_again": "Une nouvelle connexion est nécessaire pour cela.",
-  "refusal_request_expired": "La demande d'activation a expiré. Copiez-en une nouvelle."
+  "refusal_request_expired": "La demande d'activation a expiré. Copiez-en une nouvelle.",
+  "refusal_request_damaged": "La demande d'activation est endommagée. Copiez-la à nouveau en entier.",
+  "refusal_request_used": "Cette demande d'activation a déjà été utilisée. Copiez-en une nouvelle."
 }

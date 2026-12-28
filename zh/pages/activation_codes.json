@@ -14,5 +14,7 @@
   "email_unverified": "确认邮箱后即可获取激活码。",
   "issuer_unavailable": "目前无法签发激活码，稍后将恢复签发。",
   "sign_in_again": "此操作需要重新登录。",
-  "refusal_request_expired": "激活请求已过期。请重新复制。"
+  "refusal_request_expired": "激活请求已过期。请重新复制。",
+  "refusal_request_damaged": "激活请求已损坏。请重新完整复制。",
+  "refusal_request_used": "此激活请求已被使用。请复制新的请求。"
 }

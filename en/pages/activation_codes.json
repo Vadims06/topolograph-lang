@@ -14,5 +14,7 @@
   "email_unverified": "Confirm your email to get an activation code.",
   "issuer_unavailable": "Activation codes cannot be issued right now; issuing resumes later.",
   "sign_in_again": "This needs a new sign-in.",
-  "refusal_request_expired": "The activation request has expired. Copy a new one."
+  "refusal_request_expired": "The activation request has expired. Copy a new one.",
+  "refusal_request_damaged": "The activation request is damaged. Copy the whole request again.",
+  "refusal_request_used": "This activation request has already been used. Copy a new one."
 }
