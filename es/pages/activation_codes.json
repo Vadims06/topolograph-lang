@@ -1,0 +1,18 @@
+{
+  "_meta": {
+    "title": "Códigos de activación - Topolograph"
+  },
+  "heading": "Códigos de activación",
+  "request": "Solicitud de activación",
+  "get_code": "Obtener código de activación",
+  "code": "Código de activación",
+  "copy": "Copiar",
+  "installations": "Sus instalaciones",
+  "installation_id": "ID de la instalación",
+  "code_end": "Código válido hasta",
+  "remove": "Eliminar",
+  "email_unverified": "Confirme su correo para obtener un código de activación.",
+  "issuer_unavailable": "Ahora mismo no se pueden emitir códigos de activación; la emisión se reanudará más tarde.",
+  "sign_in_again": "Para esto hace falta iniciar sesión de nuevo.",
+  "refusal_request_expired": "La solicitud de activación ha caducado. Copie una nueva."
+}

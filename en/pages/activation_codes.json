@@ -1,0 +1,18 @@
+{
+  "_meta": {
+    "title": "Activation codes - Topolograph"
+  },
+  "heading": "Activation codes",
+  "request": "Activation request",
+  "get_code": "Get activation code",
+  "code": "Activation code",
+  "copy": "Copy",
+  "installations": "Your installations",
+  "installation_id": "Installation ID",
+  "code_end": "Code ends",
+  "remove": "Remove",
+  "email_unverified": "Confirm your email to get an activation code.",
+  "issuer_unavailable": "Activation codes cannot be issued right now; issuing resumes later.",
+  "sign_in_again": "This needs a new sign-in.",
+  "refusal_request_expired": "The activation request has expired. Copy a new one."
+}

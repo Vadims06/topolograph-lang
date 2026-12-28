@@ -1,0 +1,18 @@
+{
+  "_meta": {
+    "title": "激活码 - Topolograph"
+  },
+  "heading": "激活码",
+  "request": "激活请求",
+  "get_code": "获取激活码",
+  "code": "激活码",
+  "copy": "复制",
+  "installations": "您的安装",
+  "installation_id": "安装 ID",
+  "code_end": "激活码有效期至",
+  "remove": "移除",
+  "email_unverified": "确认邮箱后即可获取激活码。",
+  "issuer_unavailable": "目前无法签发激活码，稍后将恢复签发。",
+  "sign_in_again": "此操作需要重新登录。",
+  "refusal_request_expired": "激活请求已过期。请重新复制。"
+}
