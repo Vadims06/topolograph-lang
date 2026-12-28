@@ -455,6 +455,7 @@
   "paths_cost": "Cost {cost}",
   "paths_equal_one": "{count} 条路径",
   "paths_equal_other": "{count} 条等价路径",
+  "paths_listed": "列出了 {count} 条路径中的 {listed} 条；图中显示所有路径的链路。",
   "paths_path_n": "路径 {number}",
   "paths_sid_minimal": "最小",
   "paths_sid_strict": "严格",

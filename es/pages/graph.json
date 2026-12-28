@@ -455,6 +455,7 @@
   "paths_cost": "Coste {cost}",
   "paths_equal_one": "{count} ruta",
   "paths_equal_other": "{count} rutas de igual coste",
+  "paths_listed": "Se listan {listed} de {count} rutas; el grafo muestra los enlaces de todas.",
   "paths_path_n": "Ruta {number}",
   "paths_sid_minimal": "Mínima",
   "paths_sid_strict": "Estricta",

@@ -459,6 +459,7 @@
   "paths_cost": "Cost {cost}",
   "paths_equal_one": "{count} путь",
   "paths_equal_other": "{count} равных пути",
+  "paths_listed": "В списке {listed} из {count} путей; на графе показаны связи всех путей.",
   "paths_path_n": "Путь {number}",
   "paths_sid_minimal": "Минимальный",
   "paths_sid_strict": "Строгий",
