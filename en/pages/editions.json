@@ -5,7 +5,7 @@
   "ed_who_community_text": "Understand your network in an evening: upload an LSDB and look at paths and failures.",
   "ed_who_community_btn": "Install",
   "ed_who_enterprise_title": "For continuous monitoring",
-  "ed_who_enterprise_text": "Watchers and event history for your domains, free on topolograph.com. Events are kept while the watcher exists.",
+  "ed_who_enterprise_text": "Watchers and event history for your domains on topolograph.com. Events are kept while the watcher exists.",
   "ed_who_enterprise_btn": "Try on topolograph.com",
   "ed_col_community": "Self-hosted (topolograph-docker)"
 }
