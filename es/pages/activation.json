@@ -18,6 +18,7 @@
   "refusal_clock_behind": "El reloj del servidor está por detrás del código de activación. Compruebe la hora del servidor.",
   "refusal_ended": "Este código de activación ha caducado. Obtenga uno nuevo.",
   "refusal_newer_installed": "Ya hay instalado un código de activación más reciente.",
+  "refusal_gives_less": "El código daría menos que el actual: termina antes, le falta una función o tiene un límite menor. El código actual se mantiene.",
   "refusal_request_expired": "La solicitud de activación ha caducado. Copie una nueva.",
   "feature_watchers": "Watchers",
   "feature_te_tunnels": "Túneles TE",
