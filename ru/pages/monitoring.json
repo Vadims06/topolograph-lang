@@ -51,7 +51,7 @@
   "col_actions": "Действия",
   "delete_watcher": "Удалить",
   "new_install_command": "Новая команда установки",
-  "delete_watcher_confirm": "Удалить watcher {name} вместе с его графами и событиями? Его токен перестанет работать, поэтому его нужно остановить и на хосте.",
+  "delete_watcher_confirm": "Удалить watcher {name}? Его графы и события будут удалены безвозвратно. История туннелей RSVP-TE относится к аккаунту и останется. Токен watcher'а перестанет работать, поэтому его нужно остановить и на хосте.",
   "delete_watcher_with_data": "Удалить watcher и его графы",
   "watcher_deleted": "Watcher удалён",
   "watcher_delete_failed": "Не удалось удалить watcher",
