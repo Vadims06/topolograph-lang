@@ -23,5 +23,6 @@
   "feature_te_tunnels": "TE tunnels",
   "feature_sso": "Sign-in through the organisation's provider",
   "profile_online": "Online service",
-  "profile_self_hosted": "Self-hosted"
+  "profile_self_hosted": "Self-hosted",
+  "legal_documents": "Documents:"
 }

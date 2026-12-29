@@ -298,5 +298,12 @@
   "yaml_warning_ignored_name": "Attribute ignored: names with \".\" or \"$\" are not stored",
   "yaml_warning_ignored_reserved": "Attribute ignored: \"{name}\" is reserved",
   "yaml_warning_converted_to_number": "Text converted to a number",
-  "yaml_warning_line": "Line {line}: {text}"
+  "yaml_warning_line": "Line {line}: {text}",
+  "nav_help": "Help",
+  "nav_legal": "Legal",
+  "nav_faq": "FAQ",
+  "doc_eula": "EULA",
+  "doc_activation_terms": "Activation Terms",
+  "doc_activation_privacy": "Activation Privacy",
+  "doc_faq": "FAQ"
 }

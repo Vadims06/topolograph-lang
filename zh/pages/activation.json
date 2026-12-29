@@ -23,5 +23,6 @@
   "feature_te_tunnels": "TE 隧道",
   "feature_sso": "通过组织的身份提供商登录",
   "profile_online": "在线服务",
-  "profile_self_hosted": "自托管"
+  "profile_self_hosted": "自托管",
+  "legal_documents": "文件："
 }

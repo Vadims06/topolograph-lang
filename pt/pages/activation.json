@@ -23,5 +23,6 @@
   "feature_te_tunnels": "Túneis TE",
   "feature_sso": "Login pelo provedor da organização",
   "profile_online": "Serviço online",
-  "profile_self_hosted": "Hospedagem própria"
+  "profile_self_hosted": "Hospedagem própria",
+  "legal_documents": "Documentos:"
 }

@@ -23,5 +23,6 @@
   "feature_te_tunnels": "туннели TE",
   "feature_sso": "вход через провайдера организации",
   "profile_online": "Онлайн-сервис",
-  "profile_self_hosted": "Своя установка"
+  "profile_self_hosted": "Своя установка",
+  "legal_documents": "Документы:"
 }

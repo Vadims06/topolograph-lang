@@ -299,5 +299,12 @@
   "yaml_warning_ignored_name": "属性已忽略：包含 \".\" 或 \"$\" 的名称不会被保存",
   "yaml_warning_ignored_reserved": "属性已忽略：\"{name}\" 为保留名称",
   "yaml_warning_converted_to_number": "文本已转换为数字",
-  "yaml_warning_line": "第 {line} 行：{text}"
+  "yaml_warning_line": "第 {line} 行：{text}",
+  "nav_help": "帮助",
+  "nav_legal": "法律文件",
+  "nav_faq": "常见问题",
+  "doc_eula": "最终用户许可协议 (EULA)",
+  "doc_activation_terms": "激活条款",
+  "doc_activation_privacy": "激活隐私说明",
+  "doc_faq": "常见问题"
 }

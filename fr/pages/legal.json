@@ -1,0 +1,16 @@
+{
+  "_meta": {
+    "title": "Mentions légales - Topolograph"
+  },
+  "heading": "Mentions légales",
+  "version": "Version {version}",
+  "status_draft": "Projet, non en vigueur",
+  "in_force": "En vigueur",
+  "effective": "Date d'effet : {date}",
+  "all_documents": "Tous les documents",
+  "not_current": "Ce n'est pas la version en vigueur. En vigueur :",
+  "other_language": "Ce document est affiché dans une autre langue que la page : {language}.",
+  "no_documents": "Aucun document.",
+  "not_found": "Document introuvable.",
+  "load_failed": "Impossible de charger le document."
+}

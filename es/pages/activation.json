@@ -23,5 +23,6 @@
   "feature_te_tunnels": "Túneles TE",
   "feature_sso": "Inicio de sesión mediante el proveedor de la organización",
   "profile_online": "Servicio en línea",
-  "profile_self_hosted": "Autoalojado"
+  "profile_self_hosted": "Autoalojado",
+  "legal_documents": "Documentos:"
 }

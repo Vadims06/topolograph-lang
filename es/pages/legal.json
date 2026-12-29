@@ -1,0 +1,16 @@
+{
+  "_meta": {
+    "title": "Documentos legales - Topolograph"
+  },
+  "heading": "Documentos legales",
+  "version": "Versión {version}",
+  "status_draft": "Borrador, no vigente",
+  "in_force": "Vigente",
+  "effective": "Fecha de entrada en vigor: {date}",
+  "all_documents": "Todos los documentos",
+  "not_current": "Esta no es la versión vigente. Vigente:",
+  "other_language": "Este documento se muestra en un idioma distinto al de la página: {language}.",
+  "no_documents": "No hay documentos.",
+  "not_found": "Documento no encontrado.",
+  "load_failed": "No se pudo cargar el documento."
+}

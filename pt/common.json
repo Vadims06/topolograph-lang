@@ -299,5 +299,12 @@
   "yaml_warning_ignored_name": "Atributo ignorado: nomes com \".\" ou \"$\" não são armazenados",
   "yaml_warning_ignored_reserved": "Atributo ignorado: \"{name}\" é reservado",
   "yaml_warning_converted_to_number": "Texto convertido em número",
-  "yaml_warning_line": "Linha {line}: {text}"
+  "yaml_warning_line": "Linha {line}: {text}",
+  "nav_help": "Ajuda",
+  "nav_legal": "Documentos legais",
+  "nav_faq": "Perguntas frequentes",
+  "doc_eula": "EULA",
+  "doc_activation_terms": "Termos de ativação",
+  "doc_activation_privacy": "Privacidade da ativação",
+  "doc_faq": "Perguntas frequentes"
 }

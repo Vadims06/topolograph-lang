@@ -301,5 +301,12 @@
   "yaml_warning_ignored_name": "Атрибут пропущен: имена с «.» или «$» не сохраняются",
   "yaml_warning_ignored_reserved": "Атрибут пропущен: имя «{name}» зарезервировано",
   "yaml_warning_converted_to_number": "Текст преобразован в число",
-  "yaml_warning_line": "Строка {line}: {text}"
+  "yaml_warning_line": "Строка {line}: {text}",
+  "nav_help": "Помощь",
+  "nav_legal": "Правовые документы",
+  "nav_faq": "Частые вопросы",
+  "doc_eula": "Лицензионное соглашение (EULA)",
+  "doc_activation_terms": "Условия активации",
+  "doc_activation_privacy": "Конфиденциальность при активации",
+  "doc_faq": "Частые вопросы"
 }
