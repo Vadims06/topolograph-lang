@@ -18,10 +18,12 @@
   "refusal_clock_behind": "L'horloge du serveur est en retard sur le code d'activation. Vérifiez l'heure du serveur.",
   "refusal_ended": "Ce code d'activation a expiré. Obtenez-en un nouveau.",
   "refusal_newer_installed": "Un code d'activation plus récent est déjà installé.",
+  "refusal_gives_less": "Ce code d'activation donnerait moins que l'actuel : fin plus proche, fonction absente ou limite plus basse. Le code d'activation actuel reste en place.",
   "refusal_request_expired": "La demande d'activation a expiré. Copiez-en une nouvelle.",
   "feature_watchers": "Watchers",
   "feature_te_tunnels": "Tunnels TE",
   "feature_sso": "Connexion via le fournisseur de l'organisation",
   "profile_online": "Service en ligne",
-  "profile_self_hosted": "Auto-hébergé"
+  "profile_self_hosted": "Auto-hébergé",
+  "legal_documents": "Documents :"
 }

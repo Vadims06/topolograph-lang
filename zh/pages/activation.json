@@ -18,10 +18,12 @@
   "refusal_clock_behind": "服务器时钟落后于激活码。请检查服务器时间。",
   "refusal_ended": "此激活码已过期。请获取新的激活码。",
   "refusal_newer_installed": "已安装更新的激活码。",
+  "refusal_gives_less": "该激活码的权限少于当前激活码：到期更早、缺少功能或限额更低。当前激活码保持不变。",
   "refusal_request_expired": "激活请求已过期。请重新复制。",
   "feature_watchers": "Watcher",
   "feature_te_tunnels": "TE 隧道",
   "feature_sso": "通过组织的身份提供商登录",
   "profile_online": "在线服务",
-  "profile_self_hosted": "自托管"
+  "profile_self_hosted": "自托管",
+  "legal_documents": "文件："
 }

@@ -1,0 +1,17 @@
+{
+  "_meta": {
+    "title": "法律文件 - Topolograph"
+  },
+  "heading": "法律文件",
+  "version": "版本 {version}",
+  "status_draft": "草案，尚未生效",
+  "in_force": "现行有效",
+  "effective": "生效日期 {date}",
+  "all_documents": "所有文件",
+  "not_current": "这不是现行版本。现行版本：",
+  "english_original": "这是英文原文：本文件尚无译文。",
+  "stored_fields": "存储的字段",
+  "no_documents": "暂无文件。",
+  "not_found": "未找到文件。",
+  "load_failed": "无法加载文件。"
+}

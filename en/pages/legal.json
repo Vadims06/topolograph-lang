@@ -1,0 +1,17 @@
+{
+  "_meta": {
+    "title": "Legal - Topolograph"
+  },
+  "heading": "Legal",
+  "version": "Version {version}",
+  "status_draft": "Draft, not in force",
+  "in_force": "In force",
+  "effective": "Effective {date}",
+  "all_documents": "All documents",
+  "not_current": "This is not the version in force. In force:",
+  "english_original": "This is the English original: there is no translation of this document yet.",
+  "stored_fields": "Stored fields",
+  "no_documents": "No documents.",
+  "not_found": "Document not found.",
+  "load_failed": "The document could not be loaded."
+}
