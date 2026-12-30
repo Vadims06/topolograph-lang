@@ -9,7 +9,8 @@
   "effective": "Fecha de entrada en vigor: {date}",
   "all_documents": "Todos los documentos",
   "not_current": "Esta no es la versión vigente. Vigente:",
-  "other_language": "Este documento se muestra en un idioma distinto al de la página: {language}.",
+  "english_original": "Este es el original en inglés: todavía no hay traducción de este documento.",
+  "stored_fields": "Campos almacenados",
   "no_documents": "No hay documentos.",
   "not_found": "Documento no encontrado.",
   "load_failed": "No se pudo cargar el documento."

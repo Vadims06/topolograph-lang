@@ -307,6 +307,7 @@
   "nav_faq": "Частые вопросы",
   "doc_eula": "Лицензионное соглашение (EULA)",
   "doc_activation_terms": "Условия активации",
-  "doc_activation_privacy": "Конфиденциальность при активации",
-  "doc_faq": "Частые вопросы"
+  "doc_activation_privacy": "Уведомление о конфиденциальности при активации",
+  "doc_faq": "Частые вопросы",
+  "doc_processing_locations": "Места обработки данных"
 }

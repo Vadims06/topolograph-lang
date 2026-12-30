@@ -9,7 +9,8 @@
   "effective": "Date d'effet : {date}",
   "all_documents": "Tous les documents",
   "not_current": "Ce n'est pas la version en vigueur. En vigueur :",
-  "other_language": "Ce document est affiché dans une autre langue que la page : {language}.",
+  "english_original": "Ceci est l’original en anglais : il n’existe pas encore de traduction de ce document.",
+  "stored_fields": "Champs enregistrés",
   "no_documents": "Aucun document.",
   "not_found": "Document introuvable.",
   "load_failed": "Impossible de charger le document."

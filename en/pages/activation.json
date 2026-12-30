@@ -18,7 +18,7 @@
   "refusal_clock_behind": "The server clock is behind the activation code. Check the server time.",
   "refusal_ended": "This activation code has ended. Get a new one.",
   "refusal_newer_installed": "A newer activation code is already installed.",
-  "refusal_gives_less": "The code would give less than the current one: an earlier end, a missing feature or a lower limit. The current code stays.",
+  "refusal_gives_less": "The activation code would give less than the current one: an earlier end, a missing feature or a lower limit. The current activation code stays.",
   "refusal_request_expired": "The activation request has expired. Copy a new one.",
   "feature_watchers": "Watchers",
   "feature_te_tunnels": "TE tunnels",
