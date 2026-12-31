@@ -221,7 +221,6 @@
   "wizard_status_unchecked": "A análise de teste não foi executada: {reason}. O grafo ainda pode ser construído.",
   "wizard_status_dropped": "Ocorreu um erro ao processar esta LSDB.",
   "wizard_share_lsdb": "Enviar a LSDB aos desenvolvedores",
-  "wizard_share_consent": "Os dados são anonimizados antes do envio: os endereços IP públicos e os nomes de roteadores encontrados são substituídos. Os desenvolvedores podem analisar o arquivo com IA. Fica armazenado por 30 dias e pode ser excluído antes.",
   "wizard_share_sent": "LSDB enviada, número {id}.",
   "wizard_use_pair": "Escolher {pair}",
   "wizard_routers_one": "{count} roteador",
