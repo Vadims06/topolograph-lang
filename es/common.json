@@ -370,5 +370,16 @@
   "region_place_ap-southeast-5": "Malasia",
   "region_place_ap-east-1": "Hong Kong",
   "region_place_ap-northeast-1": "Tokio",
-  "region_place_ap-northeast-2": "Seúl"
+  "region_place_ap-northeast-2": "Seúl",
+  "analytics_label": "Consentimiento de analítica",
+  "analytics_consent_ga": "Con su consentimiento, utilizamos Google Analytics para analizar el tráfico del sitio. Este servicio instala cookies analíticas. Puede cambiar su elección en cualquier momento.",
+  "analytics_consent_yandex": "Con su consentimiento, utilizamos Yandex Metrica para analizar el tráfico del sitio. Este servicio instala cookies analíticas. Puede cambiar su elección en cualquier momento.",
+  "analytics_consent_both": "Con su consentimiento, utilizamos Google Analytics y Yandex Metrica para analizar el tráfico del sitio. Estos servicios instalan cookies analíticas. Puede cambiar su elección en cualquier momento.",
+  "analytics_name_yandex": "Yandex Metrica",
+  "analytics_accept": "Aceptar",
+  "analytics_reject": "Rechazar",
+  "analytics_manage": "Configurar",
+  "analytics_save": "Guardar selección",
+  "cookie_settings": "Configuración de cookies",
+  "privacy_policy": "Política de privacidad"
 }

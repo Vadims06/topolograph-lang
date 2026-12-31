@@ -372,5 +372,16 @@
   "region_place_ap-southeast-5": "Малайзия",
   "region_place_ap-east-1": "Гонконг",
   "region_place_ap-northeast-1": "Токио",
-  "region_place_ap-northeast-2": "Сеул"
+  "region_place_ap-northeast-2": "Сеул",
+  "analytics_label": "Согласие на аналитику",
+  "analytics_consent_ga": "С вашего согласия мы используем Google Analytics для анализа посещаемости сайта. Сервис устанавливает аналитические cookie. Вы можете изменить свой выбор в любое время.",
+  "analytics_consent_yandex": "С вашего согласия мы используем Яндекс Метрику для анализа посещаемости сайта. Сервис устанавливает аналитические cookie. Вы можете изменить свой выбор в любое время.",
+  "analytics_consent_both": "С вашего согласия мы используем Google Analytics и Яндекс Метрику для анализа посещаемости сайта. Сервисы устанавливают аналитические cookie. Вы можете изменить свой выбор в любое время.",
+  "analytics_name_yandex": "Яндекс Метрика",
+  "analytics_accept": "Разрешить",
+  "analytics_reject": "Отказаться",
+  "analytics_manage": "Настроить",
+  "analytics_save": "Сохранить выбор",
+  "cookie_settings": "Настройки cookie",
+  "privacy_policy": "Политика конфиденциальности"
 }

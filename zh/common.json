@@ -370,5 +370,16 @@
   "region_place_ap-southeast-5": "马来西亚",
   "region_place_ap-east-1": "香港",
   "region_place_ap-northeast-1": "东京",
-  "region_place_ap-northeast-2": "首尔"
+  "region_place_ap-northeast-2": "首尔",
+  "analytics_label": "分析同意",
+  "analytics_consent_ga": "在您同意后，我们使用 Google Analytics 分析网站访问量。该服务会设置分析 Cookie。您可以随时更改选择。",
+  "analytics_consent_yandex": "在您同意后，我们使用 Yandex Metrica 分析网站访问量。该服务会设置分析 Cookie。您可以随时更改选择。",
+  "analytics_consent_both": "在您同意后，我们使用 Google Analytics 和 Yandex Metrica 分析网站访问量。这些服务会设置分析 Cookie。您可以随时更改选择。",
+  "analytics_name_yandex": "Yandex Metrica",
+  "analytics_accept": "接受",
+  "analytics_reject": "拒绝",
+  "analytics_manage": "设置偏好",
+  "analytics_save": "保存选择",
+  "cookie_settings": "Cookie 设置",
+  "privacy_policy": "隐私政策"
 }
