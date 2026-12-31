@@ -221,7 +221,6 @@
   "wizard_status_unchecked": "The test parse did not run: {reason}. The graph can still be built.",
   "wizard_status_dropped": "An error occurred while processing this LSDB.",
   "wizard_share_lsdb": "Share the LSDB with the developers",
-  "wizard_share_consent": "The data is anonymised before it is sent: public IP addresses and the router names found are replaced. The developers may analyse the file with AI. It is kept for 30 days and can be deleted earlier.",
   "wizard_share_sent": "LSDB shared, number {id}.",
   "wizard_use_pair": "Choose {pair}",
   "wizard_routers_one": "{count} router",
