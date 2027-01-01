@@ -205,6 +205,8 @@
   "wizard_step_summary": "Resumo",
   "wizard_drop_text_multi": "ou clique para escolher; vários arquivos são várias LSDB",
   "wizard_add_lsdb": "+ Adicionar LSDB",
+  "wizard_guest_note": "Sem cadastro, o grafo é guardado por {days} dias. Para mantê-lo permanentemente, {register} antes do envio.",
+  "guest_graph_register": "entre ou cadastre-se",
   "wizard_add_hint": "Outra área, nível IS-IS ou outro fabricante no mesmo grafo.",
   "wizard_list_intro": "Um grafo a partir de várias LSDB: uma captura por área OSPF ou nível IS-IS, ou de fabricantes diferentes de um domínio. Cada LSDB tem seu fabricante, protocolo e arquivo. Ao escolher os arquivos, todas as LSDB completas são analisadas em teste juntas.",
   "wizard_lsdb_n": "LSDB {number}",

@@ -205,6 +205,8 @@
   "wizard_step_summary": "摘要",
   "wizard_drop_text_multi": "或点击选择;多个文件对应多个 LSDB",
   "wizard_add_lsdb": "+ 添加 LSDB",
+  "wizard_guest_note": "未注册时，图保存 {days} 天。如需长期保存，请在上传前{register}。",
+  "guest_graph_register": "登录或注册",
   "wizard_add_hint": "同一张图中的另一个 area、IS-IS 级别或其他厂商。",
   "wizard_list_intro": "一张图由多个 LSDB 构成:每个 OSPF area 或 IS-IS 级别一份快照,或同一域内不同厂商的快照。每个 LSDB 有各自的厂商、协议和文件。选好文件后,所有填写完整的 LSDB 会一起试解析。",
   "wizard_lsdb_n": "LSDB {number}",

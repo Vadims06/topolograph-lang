@@ -205,6 +205,8 @@
   "wizard_step_summary": "Summary",
   "wizard_drop_text_multi": "or click to choose; several files make several LSDB",
   "wizard_add_lsdb": "+ Add LSDB",
+  "wizard_guest_note": "Without registration the graph is kept for {days} days. To keep it permanently, {register} before uploading.",
+  "guest_graph_register": "sign in or sign up",
   "wizard_add_hint": "Another area, IS-IS level or vendor in the same graph.",
   "wizard_list_intro": "One graph from several LSDB: a capture per OSPF area or IS-IS level, or from different vendors of one domain. Each LSDB has its own vendor, protocol and file. Once the files are chosen, all complete LSDB are test-parsed together.",
   "wizard_lsdb_n": "LSDB {number}",

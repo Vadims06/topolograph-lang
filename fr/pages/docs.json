@@ -85,6 +85,7 @@
   "start_card_reports_title": "Rapports et automatisation",
   "start_card_reports_text": "contrôles du réseau, API REST, SDK, MCP",
   "upload_text": "L'assistant «Ajouter» → «Sortie LSDB» : constructeur, protocole, fichier. Les commandes pour votre constructeur figurent dans la référence.",
+  "upload_guest_note": "Un graphe importé sans inscription n'est visible que dans ce navigateur et est supprimé {days} jours après l'import. Les graphes d'un utilisateur inscrit ne sont pas supprimés en raison de leur ancienneté.",
   "upload_button": "Charger un LSDB",
   "upload_commands": "Commandes LSDB",
   "watcher_text": "L'assistant watcher : type, mode de session, commandes du routeur et docker compose.",
