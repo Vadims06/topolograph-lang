@@ -85,6 +85,7 @@
   "start_card_reports_title": "Reports and automation",
   "start_card_reports_text": "network checks, REST API, SDK, MCP",
   "upload_text": "The «Add» wizard → «LSDB file»: vendor, protocol, file. The commands for your vendor are in the reference.",
+  "upload_guest_note": "A graph uploaded without registration is visible only in this browser and is deleted {days} days after the upload. Graphs of a registered user are not deleted by age.",
   "upload_button": "Upload an LSDB",
   "upload_commands": "LSDB commands",
   "watcher_text": "The watcher wizard: type, session mode, router commands and docker compose.",

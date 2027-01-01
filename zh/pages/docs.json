@@ -85,6 +85,7 @@
   "start_card_reports_title": "报告与自动化",
   "start_card_reports_text": "网络检查、REST API、SDK、MCP",
   "upload_text": "「添加」向导 →「LSDB 文件」：厂商、协议、文件。所用厂商的命令见参考。",
+  "upload_guest_note": "未注册上传的图仅在此浏览器中可见，并在上传 {days} 天后删除。注册用户的图不会因时间久而被删除。",
   "upload_button": "上传 LSDB",
   "upload_commands": "LSDB 命令",
   "watcher_text": "watcher 向导：类型、会话模式、路由器命令和 docker compose。",

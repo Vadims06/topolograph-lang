@@ -85,6 +85,7 @@
   "start_card_reports_title": "Relatórios e automação",
   "start_card_reports_text": "verificações de rede, API REST, SDK, MCP",
   "upload_text": "O assistente «Adicionar» → «Arquivo LSDB»: fabricante, protocolo, arquivo. Os comandos para o seu fabricante estão na referência.",
+  "upload_guest_note": "Um grafo enviado sem cadastro é visível apenas neste navegador e é excluído {days} dias após o envio. Os grafos de um usuário cadastrado não são excluídos por idade.",
   "upload_button": "Carregar um LSDB",
   "upload_commands": "Comandos de LSDB",
   "watcher_text": "O assistente de watcher: tipo, modo de sessão, comandos do roteador e docker compose.",

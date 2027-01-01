@@ -205,6 +205,8 @@
   "wizard_step_summary": "Récapitulatif",
   "wizard_drop_text_multi": "ou cliquez pour choisir ; plusieurs fichiers donnent plusieurs LSDB",
   "wizard_add_lsdb": "+ Ajouter une LSDB",
+  "wizard_guest_note": "Sans inscription, le graphe est conservé {days} jours. Pour le conserver durablement, {register} avant l'import.",
+  "guest_graph_register": "connectez-vous ou inscrivez-vous",
   "wizard_add_hint": "Une autre area, un autre niveau IS-IS ou un autre constructeur dans le même graphe.",
   "wizard_list_intro": "Un graphe à partir de plusieurs LSDB : une capture par area OSPF ou niveau IS-IS, ou de constructeurs différents d'un même domaine. Chaque LSDB a son constructeur, son protocole et son fichier. Une fois les fichiers choisis, toutes les LSDB complètes sont analysées à blanc ensemble.",
   "wizard_lsdb_n": "LSDB {number}",
