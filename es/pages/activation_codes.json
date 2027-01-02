@@ -37,6 +37,7 @@
   "refusal_documents_not_approved": "Los documentos aún no están aprobados, por lo que no se puede emitir un código de activación.",
   "refusal_replacement_worse": "El nuevo código de activación daría menos que el actual, por lo que no se emite.",
   "refusal_too_many_installations": "Esta cuenta ha alcanzado su número de instalaciones.",
+  "refusal_bound_to_another_account": "Esta instalación está vinculada a otra cuenta o a otro servidor. Se emite un código nuevo después de eliminarla allí.",
   "refusal_rate_limited": "Demasiadas solicitudes. Inténtelo más tarde.",
   "refusal_by_policy": "Las reglas de este servicio no permiten emitir un código de activación aquí ({reason}).",
   "refusal_terms_not_accepted": "Debe aceptar los documentos para obtener un código de activación.",

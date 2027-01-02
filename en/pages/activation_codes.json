@@ -37,6 +37,7 @@
   "refusal_documents_not_approved": "The documents are not approved yet, so no activation code can be issued.",
   "refusal_replacement_worse": "The new activation code would give less than the current one, so it is not issued.",
   "refusal_too_many_installations": "This account has reached its number of installations.",
+  "refusal_bound_to_another_account": "This installation is bound to another account or another server. A new code is issued after it is removed there.",
   "refusal_rate_limited": "Too many requests. Try again later.",
   "refusal_by_policy": "The rules of this service do not allow an activation code here ({reason}).",
   "refusal_terms_not_accepted": "The documents must be accepted to get an activation code.",
