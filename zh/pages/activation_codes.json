@@ -37,6 +37,7 @@
   "refusal_documents_not_approved": "文件尚未批准，因此无法签发激活码。",
   "refusal_replacement_worse": "新激活码的权限少于当前激活码，因此不予签发。",
   "refusal_too_many_installations": "此账户的安装数量已达上限。",
+  "refusal_bound_to_another_account": "此安装已绑定到另一个账户或另一台服务器。在那里移除此安装后，才会签发新的激活码。",
   "refusal_rate_limited": "请求过多，请稍后再试。",
   "refusal_by_policy": "本服务的规则不允许在此签发激活码（{reason}）。",
   "refusal_terms_not_accepted": "获取激活码前必须接受文件。",
