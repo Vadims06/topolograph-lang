@@ -214,6 +214,7 @@
   "column.transit": "Транзит, % пар",
   "column.te_metric": "TE-метрика",
   "column.admin_group": "Admin group",
+  "column.srlg": "SRLG",
   "column.max_link_bw": "Макс. полоса связи",
   "column.max_rsrv_link_bw": "Макс. резервируемая полоса",
   "column.unreserved_bw_0": "Нерезервированная полоса 0",

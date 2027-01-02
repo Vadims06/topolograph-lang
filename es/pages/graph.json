@@ -73,6 +73,7 @@
   "column.transit": "Tránsito, % de pares",
   "column.te_metric": "Métrica TE",
   "column.admin_group": "Grupo administrativo",
+  "column.srlg": "SRLG",
   "column.max_link_bw": "BW máx. del enlace",
   "column.max_rsrv_link_bw": "BW máx. reservable",
   "column.unreserved_bw_0": "BW no reservado 0",
