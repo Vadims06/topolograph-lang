@@ -73,6 +73,7 @@
   "column.transit": "Transit, % des paires",
   "column.te_metric": "Métrique TE",
   "column.admin_group": "Admin group",
+  "column.srlg": "SRLG",
   "column.max_link_bw": "BW max du lien",
   "column.max_rsrv_link_bw": "BW max réservable",
   "column.unreserved_bw_0": "BW non réservée 0",

@@ -73,6 +73,7 @@
   "column.transit": "Trânsito, % dos pares",
   "column.te_metric": "Métrica TE",
   "column.admin_group": "Admin group",
+  "column.srlg": "SRLG",
   "column.max_link_bw": "Largura de banda máx. do link",
   "column.max_rsrv_link_bw": "Largura de banda máx. reservável",
   "column.unreserved_bw_0": "Banda não reservada 0",

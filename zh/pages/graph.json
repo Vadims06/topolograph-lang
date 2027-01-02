@@ -73,6 +73,7 @@
   "column.transit": "Transit，占节点对的百分比",
   "column.te_metric": "TE 度量",
   "column.admin_group": "Admin group",
+  "column.srlg": "SRLG",
   "column.max_link_bw": "最大链路带宽",
   "column.max_rsrv_link_bw": "最大可预留带宽",
   "column.unreserved_bw_0": "未预留带宽 0",
